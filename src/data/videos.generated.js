@@ -23,171 +23,6 @@ export const clientCovers = {
 
 export const videos = [
   {
-    "id": "farandaway-co-1",
-    "title": "1",
-    "client": "Farandaway",
-    "category": "Facebook Ads",
-    "orientation": "vertical",
-    "poster": "/posters/farandaway-co-1.jpg",
-    "src": "/videos/farandaway-co-1.mp4",
-    "description": "Scroll-stopping paid social edit with a strong opening hook, caption-first pacing and multiple test-ready frames.",
-    "tags": [
-      "Hook",
-      "Paid Social",
-      "Captions"
-    ]
-  },
-  {
-    "id": "farandaway-co-2",
-    "title": "2",
-    "client": "Farandaway",
-    "category": "Facebook Ads",
-    "orientation": "vertical",
-    "poster": "/posters/farandaway-co-2.jpg",
-    "src": "/videos/farandaway-co-2.mp4",
-    "description": "Scroll-stopping paid social edit with a strong opening hook, caption-first pacing and multiple test-ready frames.",
-    "tags": [
-      "Hook",
-      "Paid Social",
-      "Captions"
-    ]
-  },
-  {
-    "id": "farandaway-co-3",
-    "title": "3",
-    "client": "Farandaway",
-    "category": "Facebook Ads",
-    "orientation": "vertical",
-    "poster": "/posters/farandaway-co-3.jpg",
-    "src": "/videos/farandaway-co-3.mp4",
-    "description": "Scroll-stopping paid social edit with a strong opening hook, caption-first pacing and multiple test-ready frames.",
-    "tags": [
-      "Hook",
-      "Paid Social",
-      "Captions"
-    ]
-  },
-  {
-    "id": "farandaway-co-4",
-    "title": "4",
-    "client": "Farandaway",
-    "category": "Facebook Ads",
-    "orientation": "vertical",
-    "poster": "/posters/farandaway-co-4.jpg",
-    "src": "/videos/farandaway-co-4.mp4",
-    "description": "Scroll-stopping paid social edit with a strong opening hook, caption-first pacing and multiple test-ready frames.",
-    "tags": [
-      "Hook",
-      "Paid Social",
-      "Captions"
-    ]
-  },
-  {
-    "id": "farandaway-co-30-second-ai-tiktok-comment-hook-3-1",
-    "title": "30 second AI - Tiktok Comment Hook (3) (1)",
-    "client": "Farandaway",
-    "category": "Facebook Ads",
-    "orientation": "vertical",
-    "poster": "/posters/farandaway-co-30-second-ai-tiktok-comment-hook-3-1.jpg",
-    "src": "/videos/farandaway-co-30-second-ai-tiktok-comment-hook-3-1.mp4",
-    "description": "Scroll-stopping paid social edit with a strong opening hook, caption-first pacing and multiple test-ready frames.",
-    "tags": [
-      "Hook",
-      "Paid Social",
-      "Captions"
-    ]
-  },
-  {
-    "id": "farandaway-co-30-second-ai-tiktok-comment-hook-beige-wood-v2-amelia-vo-veed",
-    "title": "30 second AI - Tiktok Comment Hook (Beige Wood v2) - Amelia VO-VEED",
-    "client": "Farandaway",
-    "category": "Facebook Ads",
-    "orientation": "vertical",
-    "poster": "/posters/farandaway-co-30-second-ai-tiktok-comment-hook-beige-wood-v2-amelia-vo-veed.jpg",
-    "src": "/videos/farandaway-co-30-second-ai-tiktok-comment-hook-beige-wood-v2-amelia-vo-veed.mp4",
-    "description": "Scroll-stopping paid social edit with a strong opening hook, caption-first pacing and multiple test-ready frames.",
-    "tags": [
-      "Hook",
-      "Paid Social",
-      "Captions"
-    ]
-  },
-  {
-    "id": "farandaway-co-30sai-tiktok-comment-noir-bundle-hook-axel-vo-veed-2",
-    "title": "30sAI - Tiktok Comment - Noir - Bundle Hook - Axel VO-VEED (2)",
-    "client": "Farandaway",
-    "category": "Facebook Ads",
-    "orientation": "vertical",
-    "poster": "/posters/farandaway-co-30sai-tiktok-comment-noir-bundle-hook-axel-vo-veed-2.jpg",
-    "src": "/videos/farandaway-co-30sai-tiktok-comment-noir-bundle-hook-axel-vo-veed-2.mp4",
-    "description": "Scroll-stopping paid social edit with a strong opening hook, caption-first pacing and multiple test-ready frames.",
-    "tags": [
-      "Hook",
-      "Paid Social",
-      "Captions"
-    ]
-  },
-  {
-    "id": "farandaway-co-second-ai-tiktok-comment-hook-beige-wood-v2-axel-vo-veed-1",
-    "title": "second AI - Tiktok Comment Hook (Beige Wood v2) - Axel VO-VEED (1)",
-    "client": "Farandaway",
-    "category": "Facebook Ads",
-    "orientation": "vertical",
-    "poster": "/posters/farandaway-co-second-ai-tiktok-comment-hook-beige-wood-v2-axel-vo-veed-1.jpg",
-    "src": "/videos/farandaway-co-second-ai-tiktok-comment-hook-beige-wood-v2-axel-vo-veed-1.mp4",
-    "description": "Scroll-stopping paid social edit with a strong opening hook, caption-first pacing and multiple test-ready frames.",
-    "tags": [
-      "Hook",
-      "Paid Social",
-      "Captions"
-    ]
-  },
-  {
-    "id": "farandaway-co-tiktok-organic-original-veed-1",
-    "title": "Tiktok Organic Original-VEED (1)",
-    "client": "Farandaway",
-    "category": "Facebook Ads",
-    "orientation": "vertical",
-    "poster": "/posters/farandaway-co-tiktok-organic-original-veed-1.jpg",
-    "src": "/videos/farandaway-co-tiktok-organic-original-veed-1.mp4",
-    "description": "Scroll-stopping paid social edit with a strong opening hook, caption-first pacing and multiple test-ready frames.",
-    "tags": [
-      "Hook",
-      "Paid Social",
-      "Captions"
-    ]
-  },
-  {
-    "id": "farandaway-co-why-is-it-so-expensive_-female-ivory-tiktok-1-1",
-    "title": "Why is it so expensive_ - Female Ivory Tiktok (1) (1)",
-    "client": "Farandaway",
-    "category": "Facebook Ads",
-    "orientation": "vertical",
-    "poster": "/posters/farandaway-co-why-is-it-so-expensive_-female-ivory-tiktok-1-1.jpg",
-    "src": "/videos/farandaway-co-why-is-it-so-expensive_-female-ivory-tiktok-1-1.mp4",
-    "description": "Scroll-stopping paid social edit with a strong opening hook, caption-first pacing and multiple test-ready frames.",
-    "tags": [
-      "Hook",
-      "Paid Social",
-      "Captions"
-    ]
-  },
-  {
-    "id": "farandaway-co-why-is-it-so-expensive_male-ivory-tiktok",
-    "title": "Why is it so expensive_MALE - Ivory Tiktok ",
-    "client": "Farandaway",
-    "category": "Facebook Ads",
-    "orientation": "vertical",
-    "poster": "/posters/farandaway-co-why-is-it-so-expensive_male-ivory-tiktok.jpg",
-    "src": "/videos/farandaway-co-why-is-it-so-expensive_male-ivory-tiktok.mp4",
-    "description": "Scroll-stopping paid social edit with a strong opening hook, caption-first pacing and multiple test-ready frames.",
-    "tags": [
-      "Hook",
-      "Paid Social",
-      "Captions"
-    ]
-  },
-  {
     "id": "hey-harper-1",
     "title": "1",
     "client": "Hey Harper",
@@ -249,7 +84,7 @@ export const videos = [
   },
   {
     "id": "hey-harper-ice-video",
-    "title": "Ice Video",
+    "title": "ice-video",
     "client": "Hey Harper",
     "category": "Facebook Ads",
     "orientation": "vertical",
@@ -264,7 +99,7 @@ export const videos = [
   },
   {
     "id": "hey-harper-kc0624-03",
-    "title": "KC0624-03",
+    "title": "kc0624-03",
     "client": "Hey Harper",
     "category": "Facebook Ads",
     "orientation": "vertical",
@@ -279,7 +114,7 @@ export const videos = [
   },
   {
     "id": "hey-harper-pov-hoops-alex-video-10",
-    "title": "POV Hoops Alex - video 10",
+    "title": "pov-hoops-alex-video-10",
     "client": "Hey Harper",
     "category": "Facebook Ads",
     "orientation": "vertical",
@@ -294,7 +129,7 @@ export const videos = [
   },
   {
     "id": "hey-harper-stopmotion_2-v2",
-    "title": "StopMotion_2 v2",
+    "title": "stopmotion_2-v2",
     "client": "Hey Harper",
     "category": "Facebook Ads",
     "orientation": "vertical",
@@ -309,7 +144,7 @@ export const videos = [
   },
   {
     "id": "hey-harper-video-3",
-    "title": "VIDEO 3",
+    "title": "video-3",
     "client": "Hey Harper",
     "category": "Facebook Ads",
     "orientation": "vertical",
@@ -459,7 +294,7 @@ export const videos = [
   },
   {
     "id": "8-sheep-organics-juniors-bedtime-lotion",
-    "title": "juniors bedtime lotion",
+    "title": "juniors-bedtime-lotion",
     "client": "8 Sheep Organics",
     "category": "Social Media",
     "orientation": "vertical",
@@ -549,7 +384,7 @@ export const videos = [
   },
   {
     "id": "crybaby-wax-video-1",
-    "title": "Video 1",
+    "title": "video-1",
     "client": "Crybaby Wax",
     "category": "Social Media",
     "orientation": "vertical",
@@ -564,7 +399,7 @@ export const videos = [
   },
   {
     "id": "crybaby-wax-video-2",
-    "title": "Video 2",
+    "title": "video-2",
     "client": "Crybaby Wax",
     "category": "Social Media",
     "orientation": "vertical",
@@ -579,7 +414,7 @@ export const videos = [
   },
   {
     "id": "crybaby-wax-video-3",
-    "title": "Video 3",
+    "title": "video-3",
     "client": "Crybaby Wax",
     "category": "Social Media",
     "orientation": "vertical",
@@ -594,7 +429,7 @@ export const videos = [
   },
   {
     "id": "crybaby-wax-video-4",
-    "title": "Video 4",
+    "title": "video-4",
     "client": "Crybaby Wax",
     "category": "Social Media",
     "orientation": "vertical",
@@ -609,27 +444,12 @@ export const videos = [
   },
   {
     "id": "crybaby-wax-video-5",
-    "title": "Video 5",
+    "title": "video-5",
     "client": "Crybaby Wax",
     "category": "Social Media",
     "orientation": "vertical",
     "poster": "/posters/crybaby-wax-video-5.jpg",
     "src": "/videos/crybaby-wax-video-5.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "elevn-5",
-    "title": "~5",
-    "client": "Elevn",
-    "category": "Social Media",
-    "orientation": "vertical",
-    "poster": "/posters/elevn-5.jpg",
-    "src": "/videos/elevn-5.mp4",
     "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
       "Reels",
@@ -675,6 +495,21 @@ export const videos = [
     "orientation": "vertical",
     "poster": "/posters/elevn-4.jpg",
     "src": "/videos/elevn-4.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "elevn-5",
+    "title": "5",
+    "client": "Elevn",
+    "category": "Social Media",
+    "orientation": "vertical",
+    "poster": "/posters/elevn-5.jpg",
+    "src": "/videos/elevn-5.mp4",
     "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
       "Reels",
@@ -983,21 +818,6 @@ export const videos = [
     ]
   },
   {
-    "id": "kloudy-1-set-5-1",
-    "title": "~1. Set 5 (1)",
-    "client": "Kloudy",
-    "category": "Social Media",
-    "orientation": "vertical",
-    "poster": "/posters/kloudy-1-set-5-1.jpg",
-    "src": "/videos/kloudy-1-set-5-1.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
     "id": "kloudy-1",
     "title": "1",
     "client": "Kloudy",
@@ -1013,13 +833,13 @@ export const videos = [
     ]
   },
   {
-    "id": "kloudy-1-set-6",
-    "title": "1 Set 6",
+    "id": "kloudy-1-set-5",
+    "title": "1-set-5",
     "client": "Kloudy",
     "category": "Social Media",
     "orientation": "vertical",
-    "poster": "/posters/kloudy-1-set-6.jpg",
-    "src": "/videos/kloudy-1-set-6.mp4",
+    "poster": "/posters/kloudy-1-set-5.jpg",
+    "src": "/videos/kloudy-1-set-5.mp4",
     "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
       "Reels",
@@ -1028,13 +848,28 @@ export const videos = [
     ]
   },
   {
-    "id": "kloudy-1-set-5",
-    "title": "1. Set 5",
+    "id": "kloudy-1-set-5-1",
+    "title": "1-set-5-1",
     "client": "Kloudy",
     "category": "Social Media",
     "orientation": "vertical",
-    "poster": "/posters/kloudy-1-set-5.jpg",
-    "src": "/videos/kloudy-1-set-5.mp4",
+    "poster": "/posters/kloudy-1-set-5-1.jpg",
+    "src": "/videos/kloudy-1-set-5-1.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "kloudy-1-set-6",
+    "title": "1-set-6",
+    "client": "Kloudy",
+    "category": "Social Media",
+    "orientation": "vertical",
+    "poster": "/posters/kloudy-1-set-6.jpg",
+    "src": "/videos/kloudy-1-set-6.mp4",
     "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
       "Reels",
@@ -1059,7 +894,7 @@ export const videos = [
   },
   {
     "id": "kloudy-2-set-1",
-    "title": "2. Set 1",
+    "title": "2-set-1",
     "client": "Kloudy",
     "category": "Social Media",
     "orientation": "vertical",
@@ -1089,7 +924,7 @@ export const videos = [
   },
   {
     "id": "kloudy-4-set-4",
-    "title": "4. Set 4",
+    "title": "4-set-4",
     "client": "Kloudy",
     "category": "Social Media",
     "orientation": "vertical",
@@ -1119,7 +954,7 @@ export const videos = [
   },
   {
     "id": "send-a-friend-video-1",
-    "title": "Video 1",
+    "title": "video-1",
     "client": "Send a Friend",
     "category": "Social Media",
     "orientation": "vertical",
@@ -1134,7 +969,7 @@ export const videos = [
   },
   {
     "id": "send-a-friend-video-2",
-    "title": "video 2",
+    "title": "video-2",
     "client": "Send a Friend",
     "category": "Social Media",
     "orientation": "vertical",
@@ -1149,7 +984,7 @@ export const videos = [
   },
   {
     "id": "send-a-friend-video-3",
-    "title": "Video 3",
+    "title": "video-3",
     "client": "Send a Friend",
     "category": "Social Media",
     "orientation": "vertical",
@@ -1164,7 +999,7 @@ export const videos = [
   },
   {
     "id": "send-a-friend-video-4",
-    "title": "Video 4",
+    "title": "video-4",
     "client": "Send a Friend",
     "category": "Social Media",
     "orientation": "vertical",
@@ -1179,7 +1014,7 @@ export const videos = [
   },
   {
     "id": "ai-videos-ai-1",
-    "title": "AI-1",
+    "title": "ai-1",
     "client": "AI Studio",
     "category": "AI Videos",
     "orientation": "vertical",
@@ -1209,7 +1044,7 @@ export const videos = [
   },
   {
     "id": "ai-videos-atolea-jewelry",
-    "title": "Atolea jewelry",
+    "title": "atolea-jewelry",
     "client": "AI Studio",
     "category": "AI Videos",
     "orientation": "vertical",
@@ -1224,7 +1059,7 @@ export const videos = [
   },
   {
     "id": "ai-videos-atolea-jewelry-ad-2",
-    "title": "Atolea jewelry ad 2",
+    "title": "atolea-jewelry-ad-2",
     "client": "AI Studio",
     "category": "AI Videos",
     "orientation": "vertical",
@@ -1239,7 +1074,7 @@ export const videos = [
   },
   {
     "id": "ai-videos-baccarat-rouge-540-perfume-ad",
-    "title": "Baccarat Rouge 540 perfume ad",
+    "title": "baccarat-rouge-540-perfume-ad",
     "client": "AI Studio",
     "category": "AI Videos",
     "orientation": "vertical",
@@ -1254,7 +1089,7 @@ export const videos = [
   },
   {
     "id": "ai-videos-beast-go-cordless-blender",
-    "title": "Beast Go Cordless Blender",
+    "title": "beast-go-cordless-blender",
     "client": "AI Studio",
     "category": "AI Videos",
     "orientation": "vertical",
@@ -1269,7 +1104,7 @@ export const videos = [
   },
   {
     "id": "ai-videos-cerave-facewash-ad",
-    "title": "Cerave Facewash Ad",
+    "title": "cerave-facewash-ad",
     "client": "AI Studio",
     "category": "AI Videos",
     "orientation": "vertical",
@@ -1314,7 +1149,7 @@ export const videos = [
   },
   {
     "id": "ai-videos-rhode-peptide-lip-balm",
-    "title": "Rhode peptide lip balm",
+    "title": "rhode-peptide-lip-balm",
     "client": "AI Studio",
     "category": "AI Videos",
     "orientation": "vertical",
@@ -1329,7 +1164,7 @@ export const videos = [
   },
   {
     "id": "real-estate-_k-elsie-62962361-20261116_182909",
-    "title": "_k.elsie-62962361-20261116_182909",
+    "title": "_k-elsie-62962361-20261116_182909",
     "client": "Elsie Realty",
     "category": "Real Estate",
     "orientation": "vertical",
@@ -1344,7 +1179,7 @@ export const videos = [
   },
   {
     "id": "real-estate-_k-elsie-73385311-20250528_172703",
-    "title": "_k.elsie-73385311-20250528_172703",
+    "title": "_k-elsie-73385311-20250528_172703",
     "client": "Elsie Realty",
     "category": "Real Estate",
     "orientation": "vertical",
@@ -1359,7 +1194,7 @@ export const videos = [
   },
   {
     "id": "real-estate-_k-elsie-86392086-20261015_171614",
-    "title": "_k.elsie-86392086-20261015_171614",
+    "title": "_k-elsie-86392086-20261015_171614",
     "client": "Elsie Realty",
     "category": "Real Estate",
     "orientation": "vertical",
@@ -1374,7 +1209,7 @@ export const videos = [
   },
   {
     "id": "real-estate-_k-elsie-268061639-20260907_174254",
-    "title": "_k.elsie-268061639-20260907_174254",
+    "title": "_k-elsie-268061639-20260907_174254",
     "client": "Elsie Realty",
     "category": "Real Estate",
     "orientation": "vertical",
@@ -1389,7 +1224,7 @@ export const videos = [
   },
   {
     "id": "real-estate-_k-elsie-328666820-20260817_161815",
-    "title": "_k.elsie-328666820-20260817_161815",
+    "title": "_k-elsie-328666820-20260817_161815",
     "client": "Elsie Realty",
     "category": "Real Estate",
     "orientation": "vertical",
@@ -1404,7 +1239,7 @@ export const videos = [
   },
   {
     "id": "real-estate-_k-elsie-893573364-20261106_183630",
-    "title": "_k.elsie-893573364-20261106_183630",
+    "title": "_k-elsie-893573364-20261106_183630",
     "client": "Elsie Realty",
     "category": "Real Estate",
     "orientation": "vertical",
@@ -1419,7 +1254,7 @@ export const videos = [
   },
   {
     "id": "real-estate-_k-elsie-1216715442-20251208_173253",
-    "title": "_k.elsie-1216715442-20251208_173253",
+    "title": "_k-elsie-1216715442-20251208_173253",
     "client": "Elsie Realty",
     "category": "Real Estate",
     "orientation": "vertical",
@@ -1434,7 +1269,7 @@ export const videos = [
   },
   {
     "id": "real-estate-_k-elsie-2594065158-20261008_174806",
-    "title": "_k.elsie-2594065158-20261008_174806",
+    "title": "_k-elsie-2594065158-20261008_174806",
     "client": "Elsie Realty",
     "category": "Real Estate",
     "orientation": "vertical",
@@ -1449,7 +1284,7 @@ export const videos = [
   },
   {
     "id": "real-estate-_k-elsie-2871021874-20260323_163724",
-    "title": "_k.elsie-2871021874-20260323_163724",
+    "title": "_k-elsie-2871021874-20260323_163724",
     "client": "Elsie Realty",
     "category": "Real Estate",
     "orientation": "vertical",
@@ -1464,7 +1299,7 @@ export const videos = [
   },
   {
     "id": "real-estate-_k-elsie-3690447896-20261019_171135",
-    "title": "_k.elsie-3690447896-20261019_171135",
+    "title": "_k-elsie-3690447896-20261019_171135",
     "client": "Elsie Realty",
     "category": "Real Estate",
     "orientation": "vertical",
@@ -1479,7 +1314,7 @@ export const videos = [
   },
   {
     "id": "real-estate-_k-elsie-3938464066-20260525_173217",
-    "title": "_k.elsie-3938464066-20260525_173217",
+    "title": "_k-elsie-3938464066-20260525_173217",
     "client": "Elsie Realty",
     "category": "Real Estate",
     "orientation": "vertical",
@@ -1494,7 +1329,7 @@ export const videos = [
   },
   {
     "id": "real-estate-_k-elsie-4189788861-20261130_174713",
-    "title": "_k.elsie-4189788861-20261130_174713",
+    "title": "_k-elsie-4189788861-20261130_174713",
     "client": "Elsie Realty",
     "category": "Real Estate",
     "orientation": "vertical",
@@ -1509,7 +1344,7 @@ export const videos = [
   },
   {
     "id": "real-estate-_k-elsie-4245566242-20251222_174632",
-    "title": "_k.elsie-4245566242-20251222_174632",
+    "title": "_k-elsie-4245566242-20251222_174632",
     "client": "Elsie Realty",
     "category": "Real Estate",
     "orientation": "vertical",

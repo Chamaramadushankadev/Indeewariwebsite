@@ -426,6 +426,78 @@ async function main() {
     }
   }
 
+  // Keep videos whose original source footage has been deleted, as long as the
+  // processed file still exists in public/videos. This means you can archive or
+  // remove the large files in src/Assets without dropping work from the site.
+  const prefixMap = new Map()
+  for (const folder of folders) {
+    const cfg = FOLDER_CONFIG[folder] || {}
+    prefixMap.set(slugify(folder), {
+      client: cfg.client || folder,
+      category: cfg.category || 'Social Media',
+    })
+  }
+  for (const [folder, cfg] of Object.entries(FOLDER_CONFIG)) {
+    const prefix = slugify(folder)
+    if (!prefixMap.has(prefix)) {
+      prefixMap.set(prefix, { client: cfg.client, category: cfg.category })
+    }
+  }
+  const prefixes = [...prefixMap.keys()].sort((a, b) => b.length - a.length)
+  const seen = new Set(entries.map((entry) => entry.id))
+  const processed = (await readdir(VIDEO_DIR, { withFileTypes: true }))
+    .filter((entry) => entry.isFile() && entry.name.toLowerCase().endsWith('.mp4'))
+    .map((entry) => path.parse(entry.name).name)
+
+  for (const slug of processed) {
+    if (seen.has(slug)) continue
+    const prefix = prefixes.find((p) => slug === p || slug.startsWith(`${p}-`))
+    if (!prefix) continue
+    const posterPath = path.join(POSTER_DIR, `${slug}.jpg`)
+    if (!existsSync(posterPath)) continue
+
+    const { client, category } = prefixMap.get(prefix)
+    const copy = CATEGORY_COPY[category] || CATEGORY_COPY['Social Media']
+    const out = path.join(VIDEO_DIR, `${slug}.mp4`)
+    const outTime = await mtime(out)
+    const cacheKey = `out:${slug}`
+    const cached = cache[cacheKey]
+    let meta = cached && cached.outTime === outTime ? cached : null
+    if (!meta && canProbe) {
+      try {
+        const { width, height } = probeVideo(out)
+        meta = { outTime, width, height }
+      } catch {
+        log.warn(`Could not read video: ${path.relative(ROOT, out)}`)
+      }
+    }
+    if (meta) nextCache[cacheKey] = meta
+
+    entries.push({
+      id: slug,
+      title: slug.slice(prefix.length + 1) || slug,
+      client,
+      category,
+      orientation: meta && meta.height < meta.width ? 'horizontal' : 'vertical',
+      poster: `/posters/${slug}.jpg`,
+      src: `/videos/${slug}.mp4`,
+      description: copy.description,
+      tags: copy.tags,
+    })
+    seen.add(slug)
+    usedCategories.add(category)
+  }
+
+  // Keep covers for clients whose source folder is gone but whose cover file
+  // still exists.
+  for (const [prefix, cfg] of prefixMap) {
+    const hasVideos = entries.some((entry) => entry.client === cfg.client)
+    const coverPath = path.join(COVER_DIR, `${prefix}.jpg`)
+    if (hasVideos && existsSync(coverPath) && !clientCovers[cfg.client]) {
+      clientCovers[cfg.client] = `/posters/covers/${prefix}.jpg`
+    }
+  }
+
   entries.sort(
     (a, b) =>
       BASE_CATEGORIES.indexOf(a.category) - BASE_CATEGORIES.indexOf(b.category) ||
@@ -450,8 +522,10 @@ export const clientCovers = ${JSON.stringify(clientCovers, null, 2)}
 export const videos = ${JSON.stringify(entries, null, 2)}
 `
 
-  if (entries.length === 0 && !canEncode && existsSync(DATA_FILE)) {
-    log.warn('No videos found and ffmpeg is unavailable — keeping existing data file.')
+  if (entries.length === 0 && existsSync(DATA_FILE)) {
+    log.warn(
+      'No source videos found — keeping the existing data file. Delete it manually if you really meant to remove everything.',
+    )
   } else {
     await writeFile(DATA_FILE, body)
     log.ok(`Wrote ${path.relative(ROOT, DATA_FILE)} (${entries.length} videos)`)
