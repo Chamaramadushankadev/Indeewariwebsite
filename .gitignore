@@ -1,0 +1,23 @@
+node_modules
+dist
+.DS_Store
+*.local
+.vite
+
+# Large source + rendered videos stay on your server, not in Git.
+# Posters are small and can be committed.
+raw-videos/*
+!raw-videos/.gitkeep
+public/videos/*
+!public/videos/.gitkeep
+
+# Source footage in the client folders is too large for Git.
+src/Assets/**/*.mp4
+src/Assets/**/*.mov
+src/Assets/**/*.m4v
+src/Assets/**/*.mkv
+src/Assets/**/*.avi
+src/Assets/**/*.webm
+src/Assets/**/*.mpg
+src/Assets/**/*.mpeg
+
