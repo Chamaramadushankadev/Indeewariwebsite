@@ -7,9 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "sync": "node scripts/sync-videos.mjs",
-    "predev": "node scripts/sync-videos.mjs",
-    "prebuild": "node scripts/sync-videos.mjs",
+    "sync": "node scripts/sync-videos.mjs && node scripts/sync-posts.mjs",
+    "predev": "node scripts/sync-videos.mjs && node scripts/sync-posts.mjs",
+    "prebuild": "node scripts/sync-videos.mjs && node scripts/sync-posts.mjs",
     "compress": "bash scripts/compress-videos.sh",
     "compress:all": "bash scripts/compress-videos.sh raw-videos/*"
   },

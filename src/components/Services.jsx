@@ -17,8 +17,9 @@ export default function Services() {
             </h2>
           </div>
           <p className="section-sub">
-            From paid social to cinematic brand films — every frame is edited with
-            a purpose: hold attention, build trust, and drive action.
+            From social media management and paid social to cinematic brand films
+            — every frame is planned around attention, trust and the action you
+            want people to take.
           </p>
         </div>
 

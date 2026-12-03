@@ -13,12 +13,12 @@ export default function Stats() {
               By the numbers
             </span>
             <h2 className="stats__title">
-              Built on creativity, discipline &amp;{' '}
-              <span className="serif">consistency.</span>
+              Built on strategy, craft &amp;{' '}
+              <span className="serif">iteration.</span>
             </h2>
             <p>
-              Every project is a partnership. Here&apos;s what that looks like in
-              practice.
+              Every project is a partnership built around clear goals, fast
+              feedback and content that gets better with each batch.
             </p>
             <a href="#contact" className="btn btn--dark">
               Work with me

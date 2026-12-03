@@ -18,8 +18,8 @@ export default function Process() {
             </h2>
           </div>
           <p className="section-sub">
-            A clear, collaborative workflow — no guesswork, no endless
-            back-and-forth. You always know what&apos;s next.
+            A clear, collaborative workflow built around strategy, creative and
+            iteration — so you always know what&apos;s next and why it matters.
           </p>
         </div>
 

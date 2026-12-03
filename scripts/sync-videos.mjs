@@ -34,6 +34,10 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dirname, '..')
 const SRC_DIR = path.join(ROOT, 'src/Assets')
 const VIDEO_DIR = path.join(ROOT, 'public/videos')
+const VIDEO_DIRS = {
+  videos: VIDEO_DIR,
+  videos2: path.join(ROOT, 'public/videos2'),
+}
 const POSTER_DIR = path.join(ROOT, 'public/posters')
 const COVER_DIR = path.join(POSTER_DIR, 'covers')
 const DATA_FILE = path.join(ROOT, 'src/data/videos.generated.js')
@@ -65,7 +69,20 @@ const FOLDER_CONFIG = {
   Kloudy: { client: 'Kloudy', category: 'Social Media' },
   'Real estate': { client: 'Elsie Realty', category: 'Real Estate' },
   'Send a Friend': { client: 'Send a Friend', category: 'Social Media' },
+  // New batches render into public/videos2 so they can be uploaded separately.
+  'Corporate videos': { client: 'Corporate', category: 'Social Media', dir: 'videos2' },
+  'Magnates Media Style': { client: 'Magnates Media', category: 'YouTube', dir: 'videos2' },
+  'REI Toolbox': { client: 'REI Toolbox', category: 'YouTube', dir: 'videos2' },
+  'Short videos for scroll section': {
+    client: 'Short Form',
+    category: 'Social Media',
+    dir: 'videos2',
+  },
+  Youtube: { client: 'YouTube', category: 'YouTube', dir: 'videos2' },
 }
+
+const outputDirFor = (config) => VIDEO_DIRS[config.dir] || VIDEO_DIR
+const videoUrlFor = (config, slug) => `/${config.dir || 'videos'}/${slug}.mp4`
 
 // Clients whose work should also surface under the Facebook Ads filter, in
 // addition to their primary category.
@@ -301,7 +318,9 @@ async function main() {
     return
   }
 
-  await mkdir(VIDEO_DIR, { recursive: true })
+  for (const dir of Object.values(VIDEO_DIRS)) {
+    await mkdir(dir, { recursive: true })
+  }
   await mkdir(POSTER_DIR, { recursive: true })
   await mkdir(COVER_DIR, { recursive: true })
 
@@ -330,6 +349,7 @@ async function main() {
     const config = FOLDER_CONFIG[folder] || {}
     const client = config.client || folder
     const category = config.category || 'Social Media'
+    const outDir = outputDirFor(config)
     const copy = CATEGORY_COPY[category] || CATEGORY_COPY['Social Media']
     usedCategories.add(category)
 
@@ -363,7 +383,7 @@ async function main() {
         let newestOut = 0
         for (const name of videos) {
           const slug = `${folderSlug}-${slugify(path.parse(name).name)}`
-          newestOut = Math.max(newestOut, await mtime(path.join(VIDEO_DIR, `${slug}.mp4`)))
+          newestOut = Math.max(newestOut, await mtime(path.join(outDir, `${slug}.mp4`)))
         }
         shouldWrite = chosen.time > newestOut
       }
@@ -388,7 +408,7 @@ async function main() {
       const src = path.join(folderPath, name)
       const base = path.parse(name).name
       const slug = `${folderSlug}-${slugify(base)}`
-      const out = path.join(VIDEO_DIR, `${slug}.mp4`)
+      const out = path.join(outDir, `${slug}.mp4`)
       const poster = path.join(POSTER_DIR, `${slug}.jpg`)
       const srcTime = await mtime(src)
       const cached = cache[src]
@@ -436,7 +456,7 @@ async function main() {
         categories: categoriesFor(client, category),
         orientation,
         poster: `/posters/${slug}.jpg`,
-        src: `/videos/${slug}.mp4`,
+        src: videoUrlFor(config, slug),
         description: copy.description,
         tags: copy.tags,
       })
@@ -462,11 +482,16 @@ async function main() {
   }
   const prefixes = [...prefixMap.keys()].sort((a, b) => b.length - a.length)
   const seen = new Set(entries.map((entry) => entry.id))
-  const processed = (await readdir(VIDEO_DIR, { withFileTypes: true }))
-    .filter((entry) => entry.isFile() && entry.name.toLowerCase().endsWith('.mp4'))
-    .map((entry) => path.parse(entry.name).name)
+  const processed = []
+  for (const [dirName, dir] of Object.entries(VIDEO_DIRS)) {
+    const files = await readdir(dir, { withFileTypes: true })
+    for (const file of files) {
+      if (!file.isFile() || !file.name.toLowerCase().endsWith('.mp4')) continue
+      processed.push({ slug: path.parse(file.name).name, dirName })
+    }
+  }
 
-  for (const slug of processed) {
+  for (const { slug, dirName } of processed) {
     if (seen.has(slug)) continue
     const prefix = prefixes.find((p) => slug === p || slug.startsWith(`${p}-`))
     if (!prefix) continue
@@ -475,7 +500,7 @@ async function main() {
 
     const { client, category } = prefixMap.get(prefix)
     const copy = CATEGORY_COPY[category] || CATEGORY_COPY['Social Media']
-    const out = path.join(VIDEO_DIR, `${slug}.mp4`)
+    const out = path.join(VIDEO_DIRS[dirName], `${slug}.mp4`)
     const outTime = await mtime(out)
     const cacheKey = `out:${slug}`
     const cached = cache[cacheKey]
@@ -498,7 +523,7 @@ async function main() {
       categories: categoriesFor(client, category),
       orientation: meta && meta.height < meta.width ? 'horizontal' : 'vertical',
       poster: `/posters/${slug}.jpg`,
-      src: `/videos/${slug}.mp4`,
+      src: `/${dirName}/${slug}.mp4`,
       description: copy.description,
       tags: copy.tags,
     })

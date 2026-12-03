@@ -45,9 +45,9 @@ export default function Contact() {
               <span className="serif serif--gold">project.</span>
             </h2>
             <p className="contact__lead">
-              Tell me what you&apos;re building. I usually reply within one
-              business day — and I&apos;ll let you know honestly if I&apos;m the
-              right fit.
+              Tell me what you&apos;re building and the result you need. I&apos;ll
+              reply within one business day with an honest take on the right
+              content strategy — and whether I&apos;m the right fit.
             </p>
 
             <div className="contact__details">

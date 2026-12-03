@@ -47,7 +47,7 @@ export default function ClientModal({ name, videos, onClose, onPlay }) {
           {videos.map((video) => (
             <button
               key={video.id}
-              className="client-modal__item"
+              className={`client-modal__item is-${video.orientation}`}
               onClick={() => onPlay(video)}
               aria-label="Play video"
             >

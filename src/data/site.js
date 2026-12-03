@@ -10,10 +10,10 @@ export const formEndpoint = ''
 export const profile = {
   name: 'Indeewari Ranasinghe',
   firstName: 'Indeewari',
-  role: 'Video Editor & Creative Director',
-  tagline: 'I turn ideas into videos that stop the scroll and sell.',
+  role: 'Video Editor & Social Media Strategist',
+  tagline: 'Social media strategy and video editing that turn attention into growth.',
   intro:
-    'I help brands and creators grow with scroll-stopping Facebook ads, YouTube videos, social content, AI-driven visuals and cinematic real estate films — built for both vertical and horizontal screens.',
+    'I help brands and creators turn social video into a measurable growth channel — pairing scroll-stopping edits with the strategy, content management and creative testing that make content perform.',
   email: 'hello@indeewariranasinghe.com',
   phone: '+94 76 123 4567',
   location: 'Colombo, Sri Lanka',
@@ -35,6 +35,7 @@ export const navLinks = [
 ]
 
 export const platforms = [
+  'Content Strategy',
   'Meta Ads',
   'YouTube',
   'TikTok',
@@ -43,15 +44,14 @@ export const platforms = [
   'After Effects',
   'DaVinci Resolve',
   'CapCut',
-  'Midjourney',
   'Runway',
 ]
 
 export const stats = [
-  { value: '5+', label: 'Years creating' },
-  { value: '15k+', label: 'Videos delivered' },
+  { value: '5+', label: 'Years in social video' },
+  { value: '15k+', label: 'Assets delivered' },
   { value: '60+', label: 'Brands & creators' },
-  { value: '25M+', label: 'Organic views' },
+  { value: '25M+', label: 'Organic views generated' },
 ]
 
 export const services = [
@@ -61,8 +61,8 @@ export const services = [
     number: '01',
     title: 'Facebook Ads',
     description:
-      'Thumb-stopping ad creatives engineered for conversions — hooks, captions, and multiple variations built for testing.',
-    tags: ['UGC edits', 'Ad hooks', 'A/B variants'],
+      'Performance creative built as a system — hooks, angles, captions and test-ready variants mapped to your offer, audience and funnel stage.',
+    tags: ['Hook testing', 'Ad variants', 'Creative strategy'],
     featured: false,
   },
   {
@@ -71,8 +71,8 @@ export const services = [
     number: '02',
     title: 'YouTube Videos',
     description:
-      'Long-form storytelling that keeps watch time high — pacing, sound design, b-roll and graphics that feel premium.',
-    tags: ['Long-form', 'Retention edits', 'Thumbnails'],
+      'Retention-led edits that keep viewers watching — strong openings, clean pacing, sound design and graphics that make every minute earn the next.',
+    tags: ['Retention edits', 'Long-form', 'Thumbnails'],
     featured: false,
   },
   {
@@ -81,28 +81,38 @@ export const services = [
     number: '03',
     title: 'Social Media Videos',
     description:
-      'Reels, Shorts and TikToks crafted for the algorithm — fast hooks, bold captions and vertical-first framing.',
-    tags: ['Reels', 'Shorts', 'TikTok'],
+      'Platform-native Reels, Shorts and TikToks planned around content pillars, hooks and posting cadence — built as a repeatable system, not one-off posts.',
+    tags: ['Reels', 'Shorts', 'Content systems'],
+    featured: false,
+  },
+  {
+    id: 'social-management',
+    icon: 'compass',
+    number: '04',
+    title: 'Social Media Management',
+    description:
+      'End-to-end ownership of your channels — content pillars, calendars, posting, community and monthly reporting, so your feed stays consistent and compounds.',
+    tags: ['Strategy', 'Scheduling', 'Reporting'],
     featured: false,
   },
   {
     id: 'ai',
     icon: 'sparkles',
-    number: '04',
+    number: '05',
     title: 'AI Videos',
     description:
-      'Generative visuals and AI-assisted production that let your brand create impossible scenes on a realistic budget.',
-    tags: ['AI avatars', 'Generative B-roll', 'Motion'],
+      'AI-assisted creative that lets your brand produce impossible visuals and rapid test variants without blowing the production budget.',
+    tags: ['AI production', 'Creative testing', 'Motion'],
     featured: true,
   },
   {
     id: 'real-estate',
     icon: 'home',
-    number: '05',
+    number: '06',
     title: 'Real Estate Videos',
     description:
-      'Cinematic property tours and listing films that make every space feel aspirational — for agents, developers and Airbnb hosts.',
-    tags: ['Property tours', 'Drone', 'Walkthroughs'],
+      'Cinematic property films that sell the lifestyle first — smooth walkthroughs, clean reveals and vertical cutdowns for social.',
+    tags: ['Property tours', 'Walkthroughs', 'Social cutdowns'],
     featured: false,
   },
 ]
@@ -119,12 +129,12 @@ export const tools = [
 ]
 
 export const capabilities = [
-  'Story-first editing & pacing',
-  'Hook writing for paid social',
+  'Social content strategy & pillars',
+  'Hook writing & retention editing',
+  'Paid social creative testing',
+  'Platform-native vertical & horizontal edits',
   'Colour grading & sound design',
-  'Motion graphics & titles',
-  'AI-assisted production',
-  'Vertical & horizontal delivery',
+  'Social media management & reporting',
 ]
 
 export const process = [
@@ -133,40 +143,40 @@ export const process = [
     icon: 'compass',
     title: 'Discover',
     description:
-      'We talk goals, audience and offer. I map the angle that will actually move the needle.',
+      'We start with your goals, audience and offer. I map the angles, hooks and formats most likely to move the metric you care about.',
   },
   {
     step: '02',
     icon: 'script',
-    title: 'Script & Storyboard',
+    title: 'Strategy & Storyboard',
     description:
-      'Hooks, structure and shot lists come together so every second has a job to do.',
+      'Content pillars, scripts and shot lists come together so every video has a clear job in the funnel — not just a pretty edit.',
   },
   {
     step: '03',
     icon: 'film',
     title: 'Produce & Edit',
     description:
-      'Filming or AI generation, then editing, motion, colour and sound — crafted frame by frame.',
+      'Filming or AI generation, then editing, motion, colour and sound — crafted frame by frame for the platform it lives on.',
   },
   {
     step: '04',
     icon: 'send',
     title: 'Deliver & Iterate',
     description:
-      'You get platform-ready files in every ratio, plus revisions until it performs.',
+      'You get platform-ready files in every ratio, plus structured variants and learnings so the next batch performs better.',
   },
 ]
 
 export const experience = [
   {
     period: '2023 — Present',
-    role: 'Freelance Video Editor & Creative Director',
-    company: 'Remote · Global clients',
+    role: 'Freelance Video Editor & Social Media Strategist',
+    company: 'Remote · Global brands & creators',
   },
   {
     period: '2021 — 2023',
-    role: 'Senior Video Editor',
+    role: 'Senior Video Editor & Content Strategist',
     company: 'Digital marketing agency',
   },
   {
@@ -182,20 +192,20 @@ export const testimonials = [
     role: 'Founder, Bloom Skincare',
     initials: 'AP',
     quote:
-      'Indeewari understood our brand in one call. The Facebook ads she edited tripled our click-through rate and still feel on-brand. She is now our go-to editor.',
+      'Indeewari did more than edit our ads — she rebuilt how we approach creative. The hooks and variants she delivered cut our cost per result and finally made our paid social feel on-brand.',
   },
   {
     name: 'Thomas Reid',
     role: 'YouTube Creator · 480K subs',
     initials: 'TR',
     quote:
-      'My retention jumped after we changed up the edit style. Fast, creative and genuinely obsessed with the details — exactly what you want in an editor.',
+      'Our retention curve changed the moment we started working together. She thinks like a strategist and edits like a perfectionist — a rare combination.',
   },
   {
     name: 'Nimal Fernando',
     role: 'Director, Serene Living Realty',
     initials: 'NF',
     quote:
-      'The property films came out cinematic and sold two listings within a week. The vertical cuts were perfect for Instagram too. Highly recommended.',
+      'The property films felt cinematic and premium, and the vertical cutdowns gave us a week of social content. Two listings sold faster than expected.',
   },
 ]

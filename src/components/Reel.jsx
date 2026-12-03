@@ -1,7 +1,18 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { videos } from '../data/videos.js'
 import { Icon } from './Icons.jsx'
 import VideoModal from './VideoModal.jsx'
+
+const shuffle = (items) => {
+  const arr = [...items]
+  let seed = 20260511
+  for (let i = arr.length - 1; i > 0; i -= 1) {
+    seed = (seed * 1664525 + 1013904223) >>> 0
+    const j = seed % (i + 1)
+    ;[arr[i], arr[j]] = [arr[j], arr[i]]
+  }
+  return arr
+}
 
 export default function Reel() {
   const [active, setActive] = useState(null)
@@ -11,7 +22,18 @@ export default function Reel() {
   const dragRef = useRef({ down: false, startX: 0, startLeft: 0, moved: false })
   const suppressClickRef = useRef(false)
 
-  const reels = videos.filter((v) => v.orientation === 'vertical')
+  const reels = useMemo(
+    () =>
+      shuffle(
+        videos.filter(
+          (v) =>
+            v.orientation === 'vertical' &&
+            v.client !== 'Dvision Media' &&
+            !v.id.includes('ronrana'),
+        ),
+      ),
+    [],
+  )
   // Duplicate once so the rail can loop seamlessly while scrolling.
   const track = [...reels, ...reels]
 
@@ -111,11 +133,11 @@ export default function Reel() {
           </span>
           <h2 className="reel__title">
             <span>Short-form</span>
-            <span className="reel__title-serif serif">video production</span>
+            <span className="reel__title-serif serif">content, at scale</span>
           </h2>
           <p className="reel__sub">
-            Vertical-first edits built to hook in the first second and hold to the
-            last. Reels, Shorts and TikToks — consistently, at scale.
+            Vertical-first edits engineered to hook in the first second and hold to
+            the last — built for Reels, Shorts, TikTok and paid social.
           </p>
         </div>
       </div>

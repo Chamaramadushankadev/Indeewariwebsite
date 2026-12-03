@@ -10,6 +10,8 @@ raw-videos/*
 !raw-videos/.gitkeep
 public/videos/*
 !public/videos/.gitkeep
+public/videos2/*
+!public/videos2/.gitkeep
 
 # Source footage in the client folders is too large for Git.
 src/Assets/**/*.mp4

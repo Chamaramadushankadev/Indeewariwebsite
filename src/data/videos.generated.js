@@ -349,6 +349,114 @@ export const videos = [
     ]
   },
   {
+    "id": "magnates-media-style-allen-stanford-v2",
+    "title": "Allen Stanford v2",
+    "client": "Magnates Media",
+    "category": "YouTube",
+    "categories": [
+      "YouTube"
+    ],
+    "orientation": "horizontal",
+    "poster": "/posters/magnates-media-style-allen-stanford-v2.jpg",
+    "src": "/videos2/magnates-media-style-allen-stanford-v2.mp4",
+    "description": "Long-form edit built for retention — clean pacing, polished sound design and graphics that feel premium.",
+    "tags": [
+      "Long-form",
+      "Retention",
+      "Sound design"
+    ]
+  },
+  {
+    "id": "magnates-media-style-enron-corporation_rev2",
+    "title": "Enron Corporation_rev2",
+    "client": "Magnates Media",
+    "category": "YouTube",
+    "categories": [
+      "YouTube"
+    ],
+    "orientation": "horizontal",
+    "poster": "/posters/magnates-media-style-enron-corporation_rev2.jpg",
+    "src": "/videos2/magnates-media-style-enron-corporation_rev2.mp4",
+    "description": "Long-form edit built for retention — clean pacing, polished sound design and graphics that feel premium.",
+    "tags": [
+      "Long-form",
+      "Retention",
+      "Sound design"
+    ]
+  },
+  {
+    "id": "magnates-media-style-ronni-chasen-v2",
+    "title": "Ronni Chasen v2",
+    "client": "Magnates Media",
+    "category": "YouTube",
+    "categories": [
+      "YouTube"
+    ],
+    "orientation": "horizontal",
+    "poster": "/posters/magnates-media-style-ronni-chasen-v2.jpg",
+    "src": "/videos2/magnates-media-style-ronni-chasen-v2.mp4",
+    "description": "Long-form edit built for retention — clean pacing, polished sound design and graphics that feel premium.",
+    "tags": [
+      "Long-form",
+      "Retention",
+      "Sound design"
+    ]
+  },
+  {
+    "id": "rei-toolbox-rei-toolbox",
+    "title": "REI toolbox",
+    "client": "REI Toolbox",
+    "category": "YouTube",
+    "categories": [
+      "YouTube"
+    ],
+    "orientation": "horizontal",
+    "poster": "/posters/rei-toolbox-rei-toolbox.jpg",
+    "src": "/videos2/rei-toolbox-rei-toolbox.mp4",
+    "description": "Long-form edit built for retention — clean pacing, polished sound design and graphics that feel premium.",
+    "tags": [
+      "Long-form",
+      "Retention",
+      "Sound design"
+    ]
+  },
+  {
+    "id": "youtube-history-of-jagermeister",
+    "title": "History of Jägermeister",
+    "client": "YouTube",
+    "category": "YouTube",
+    "categories": [
+      "YouTube"
+    ],
+    "orientation": "horizontal",
+    "poster": "/posters/youtube-history-of-jagermeister.jpg",
+    "src": "/videos2/youtube-history-of-jagermeister.mp4",
+    "description": "Long-form edit built for retention — clean pacing, polished sound design and graphics that feel premium.",
+    "tags": [
+      "Long-form",
+      "Retention",
+      "Sound design"
+    ]
+  },
+  {
+    "id": "youtube-prime",
+    "title": "Prime",
+    "client": "YouTube",
+    "category": "YouTube",
+    "categories": [
+      "YouTube"
+    ],
+    "orientation": "horizontal",
+    "poster": "/posters/youtube-prime.jpg",
+    "src": "/videos2/youtube-prime.mp4",
+    "description": "Long-form edit built for retention — clean pacing, polished sound design and graphics that feel premium.",
+    "tags": [
+      "Long-form",
+      "Retention",
+      "Sound design"
+    ]
+  },
+  {
     "id": "bamboo-ave-2",
     "title": "2",
     "client": "Bamboo Ave",
@@ -417,6 +525,78 @@ export const videos = [
     "orientation": "vertical",
     "poster": "/posters/bamboo-ave-5.jpg",
     "src": "/videos/bamboo-ave-5.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "corporate-videos-intro-v2",
+    "title": "Intro v2",
+    "client": "Corporate",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "horizontal",
+    "poster": "/posters/corporate-videos-intro-v2.jpg",
+    "src": "/videos2/corporate-videos-intro-v2.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "corporate-videos-payrexx-intro-video",
+    "title": "Payrexx Intro video",
+    "client": "Corporate",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "horizontal",
+    "poster": "/posters/corporate-videos-payrexx-intro-video.jpg",
+    "src": "/videos2/corporate-videos-payrexx-intro-video.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "corporate-videos-v3",
+    "title": "v3",
+    "client": "Corporate",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "horizontal",
+    "poster": "/posters/corporate-videos-v3.jpg",
+    "src": "/videos2/corporate-videos-v3.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "corporate-videos-webbuzz-promo-video_v2-1",
+    "title": "Webbuzz promo video_v2.1",
+    "client": "Corporate",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "horizontal",
+    "poster": "/posters/corporate-videos-webbuzz-promo-video_v2-1.jpg",
+    "src": "/videos2/corporate-videos-webbuzz-promo-video_v2-1.mp4",
     "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
       "Reels",
@@ -1214,6 +1394,168 @@ export const videos = [
     ]
   },
   {
+    "id": "short-videos-for-scroll-section-_2",
+    "title": "_2",
+    "client": "Short Form",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/short-videos-for-scroll-section-_2.jpg",
+    "src": "/videos2/short-videos-for-scroll-section-_2.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "short-videos-for-scroll-section-1",
+    "title": "1",
+    "client": "Short Form",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/short-videos-for-scroll-section-1.jpg",
+    "src": "/videos2/short-videos-for-scroll-section-1.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "short-videos-for-scroll-section-1-1",
+    "title": "1~1",
+    "client": "Short Form",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/short-videos-for-scroll-section-1-1.jpg",
+    "src": "/videos2/short-videos-for-scroll-section-1-1.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "short-videos-for-scroll-section-ai-tech-video-2",
+    "title": "AI Tech Video 2",
+    "client": "Short Form",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/short-videos-for-scroll-section-ai-tech-video-2.jpg",
+    "src": "/videos2/short-videos-for-scroll-section-ai-tech-video-2.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "short-videos-for-scroll-section-az-coffee",
+    "title": "Az Coffee",
+    "client": "Short Form",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/short-videos-for-scroll-section-az-coffee.jpg",
+    "src": "/videos2/short-videos-for-scroll-section-az-coffee.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "short-videos-for-scroll-section-distraction-from-the-devil-1",
+    "title": "Distraction-from-the-devil-1",
+    "client": "Short Form",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/short-videos-for-scroll-section-distraction-from-the-devil-1.jpg",
+    "src": "/videos2/short-videos-for-scroll-section-distraction-from-the-devil-1.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "short-videos-for-scroll-section-tech-video-1",
+    "title": "Tech Video 1",
+    "client": "Short Form",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/short-videos-for-scroll-section-tech-video-1.jpg",
+    "src": "/videos2/short-videos-for-scroll-section-tech-video-1.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "short-videos-for-scroll-section-undalini-fusion-retreat",
+    "title": "undalini Fusion Retreat",
+    "client": "Short Form",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/short-videos-for-scroll-section-undalini-fusion-retreat.jpg",
+    "src": "/videos2/short-videos-for-scroll-section-undalini-fusion-retreat.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "short-videos-for-scroll-section-video-1",
+    "title": "Video 1",
+    "client": "Short Form",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/short-videos-for-scroll-section-video-1.jpg",
+    "src": "/videos2/short-videos-for-scroll-section-video-1.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
     "id": "ai-videos-ai-1",
     "title": "ai-1",
     "client": "AI Studio",
@@ -1314,24 +1656,6 @@ export const videos = [
     "orientation": "vertical",
     "poster": "/posters/ai-videos-cerave-facewash-ad.jpg",
     "src": "/videos/ai-videos-cerave-facewash-ad.mp4",
-    "description": "AI-assisted product spot blending generative visuals with motion graphics and sound design — impossible scenes, zero shoot budget.",
-    "tags": [
-      "AI",
-      "Product",
-      "Motion"
-    ]
-  },
-  {
-    "id": "ai-videos-kaylammendez-3809515087-20261013_202734",
-    "title": "kaylammendez-3809515087-20261013_202734",
-    "client": "AI Studio",
-    "category": "AI Videos",
-    "categories": [
-      "AI Videos"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/ai-videos-kaylammendez-3809515087-20261013_202734.jpg",
-    "src": "/videos/ai-videos-kaylammendez-3809515087-20261013_202734.mp4",
     "description": "AI-assisted product spot blending generative visuals with motion graphics and sound design — impossible scenes, zero shoot budget.",
     "tags": [
       "AI",

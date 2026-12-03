@@ -17,8 +17,8 @@ export default function Testimonials() {
             </h2>
           </div>
           <p className="section-sub">
-            Long-term relationships, not one-off jobs. Here&apos;s what a few
-            collaborators had to say.
+            Long-term partnerships, not one-off edits. Here&apos;s what a few
+            collaborators had to say about the strategy and the craft.
           </p>
         </div>
 

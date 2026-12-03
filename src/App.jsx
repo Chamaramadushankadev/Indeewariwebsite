@@ -4,6 +4,7 @@ import Marquee from './components/Marquee.jsx'
 import Services from './components/Services.jsx'
 import Portfolio from './components/Portfolio.jsx'
 import Reel from './components/Reel.jsx'
+import SocialFeed from './components/SocialFeed.jsx'
 import About from './components/About.jsx'
 import Process from './components/Process.jsx'
 import Stats from './components/Stats.jsx'
@@ -17,6 +18,7 @@ export default function App() {
       <Nav />
       <main>
         <Hero />
+        <SocialFeed />
         <Marquee />
         <Services />
         <Portfolio />

@@ -29,6 +29,9 @@ RSYNC_SSH="ssh -i $KEY -p $PORT -o StrictHostKeyChecking=accept-new"
 echo "→ Uploading videos..."
 rsync -avz --progress -e "$RSYNC_SSH" public/videos/ "$USER@$HOST:$REMOTE/public/videos/"
 
+echo "→ Uploading videos2..."
+rsync -avz --progress -e "$RSYNC_SSH" public/videos2/ "$USER@$HOST:$REMOTE/public/videos2/"
+
 echo "→ Uploading posters..."
 rsync -avz --progress -e "$RSYNC_SSH" public/posters/ "$USER@$HOST:$REMOTE/public/posters/"
 

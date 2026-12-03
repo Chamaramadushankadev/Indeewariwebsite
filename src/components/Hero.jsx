@@ -16,8 +16,8 @@ export default function Hero() {
           </span>
 
           <h1 className="hero__title">
-            I craft videos that{' '}
-            <em className="serif serif--gold">stop the scroll</em> and sell.
+            Social media strategy and video editing that turn attention into{' '}
+            <em className="serif serif--gold">measurable growth.</em>
           </h1>
 
           <p className="hero__lead">{profile.intro}</p>
@@ -60,7 +60,7 @@ export default function Hero() {
                   <span className="portrait__role">
                     Video Editor
                     <br />
-                    &amp; Creative Director
+                    &amp; Social Media Strategist
                   </span>
                 </div>
               )}
@@ -72,7 +72,7 @@ export default function Hero() {
 
             <div className="float-card float-card--stat">
               <span className="float-card__value">15k+</span>
-              <span className="float-card__label">Videos delivered</span>
+              <span className="float-card__label">Assets delivered</span>
               <div className="float-card__bar" aria-hidden="true">
                 <span />
               </div>
