@@ -1,0 +1,10 @@
+node_modules
+dist
+.git
+.gitignore
+.DS_Store
+*.log
+
+# Large source footage is synced locally before building; not needed in image.
+raw-videos
+src/Assets
