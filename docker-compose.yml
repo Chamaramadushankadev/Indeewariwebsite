@@ -14,4 +14,4 @@ services:
 networks:
   proxy:
     external: true
-    name: nexapro_default
+    name: nexapro-network
