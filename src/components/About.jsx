@@ -11,6 +11,7 @@ import { Reveal } from './Reveal.jsx'
 export default function About() {
   const [imgOk, setImgOk] = useState(true)
 
+  
   return (
     <section className="section about" id="about">
       <div className="container">
