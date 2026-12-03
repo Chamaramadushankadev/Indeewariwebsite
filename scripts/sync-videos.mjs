@@ -53,7 +53,6 @@ const IMAGE_EXTS = new Set(['.jpg', '.jpeg', '.png', '.webp', '.avif'])
 
 // Folder name (exactly as it appears in src/Assets) → display client + category.
 const FOLDER_CONFIG = {
-  '8 Sheep Organics': { client: '8 Sheep Organics', category: 'Social Media' },
   'AI videos': { client: 'AI Studio', category: 'AI Videos' },
   'Bamboo ave': { client: 'Bamboo Ave', category: 'Social Media' },
   'Crybaby wax': { client: 'Crybaby Wax', category: 'Social Media' },
@@ -66,6 +65,23 @@ const FOLDER_CONFIG = {
   Kloudy: { client: 'Kloudy', category: 'Social Media' },
   'Real estate': { client: 'Elsie Realty', category: 'Real Estate' },
   'Send a Friend': { client: 'Send a Friend', category: 'Social Media' },
+}
+
+// Clients whose work should also surface under the Facebook Ads filter, in
+// addition to their primary category.
+const FACEBOOK_ADS_CLIENTS = new Set([
+  'Bamboo Ave',
+  'Hey Harper',
+  'Kloudy',
+  'Elevn',
+  'Send a Friend',
+])
+
+const categoriesFor = (client, category) => {
+  if (category === 'Facebook Ads' || !FACEBOOK_ADS_CLIENTS.has(client)) {
+    return [category]
+  }
+  return [category, 'Facebook Ads']
 }
 
 const BASE_CATEGORIES = [
@@ -417,6 +433,7 @@ async function main() {
         title: base,
         client,
         category,
+        categories: categoriesFor(client, category),
         orientation,
         poster: `/posters/${slug}.jpg`,
         src: `/videos/${slug}.mp4`,
@@ -478,6 +495,7 @@ async function main() {
       title: slug.slice(prefix.length + 1) || slug,
       client,
       category,
+      categories: categoriesFor(client, category),
       orientation: meta && meta.height < meta.width ? 'horizontal' : 'vertical',
       poster: `/posters/${slug}.jpg`,
       src: `/videos/${slug}.mp4`,

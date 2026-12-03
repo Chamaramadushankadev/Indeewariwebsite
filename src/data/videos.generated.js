@@ -12,13 +12,15 @@ export const categories = [
 
 export const clientCovers = {
   "AI Studio": "/posters/covers/ai-videos.jpg",
+  "Bamboo Ave": "/posters/covers/bamboo-ave.jpg",
   "Crybaby Wax": "/posters/covers/crybaby-wax.jpg",
   "Dvision Media": "/posters/covers/dvision-media.jpg",
   "Elevn": "/posters/covers/elevn.jpg",
   "Hey Harper": "/posters/covers/hey-harper.jpg",
   "Iboat NYC": "/posters/covers/iboatnyc.jpg",
   "Investopia": "/posters/covers/investopia-online.jpg",
-  "Kloudy": "/posters/covers/kloudy.jpg"
+  "Kloudy": "/posters/covers/kloudy.jpg",
+  "Send a Friend": "/posters/covers/send-a-friend.jpg"
 }
 
 export const videos = [
@@ -27,6 +29,9 @@ export const videos = [
     "title": "1",
     "client": "Hey Harper",
     "category": "Facebook Ads",
+    "categories": [
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/hey-harper-1.jpg",
     "src": "/videos/hey-harper-1.mp4",
@@ -42,6 +47,9 @@ export const videos = [
     "title": "5",
     "client": "Hey Harper",
     "category": "Facebook Ads",
+    "categories": [
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/hey-harper-5.jpg",
     "src": "/videos/hey-harper-5.mp4",
@@ -57,6 +65,9 @@ export const videos = [
     "title": "6",
     "client": "Hey Harper",
     "category": "Facebook Ads",
+    "categories": [
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/hey-harper-6.jpg",
     "src": "/videos/hey-harper-6.mp4",
@@ -72,6 +83,9 @@ export const videos = [
     "title": "7v3",
     "client": "Hey Harper",
     "category": "Facebook Ads",
+    "categories": [
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/hey-harper-7v3.jpg",
     "src": "/videos/hey-harper-7v3.mp4",
@@ -87,6 +101,9 @@ export const videos = [
     "title": "ice-video",
     "client": "Hey Harper",
     "category": "Facebook Ads",
+    "categories": [
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/hey-harper-ice-video.jpg",
     "src": "/videos/hey-harper-ice-video.mp4",
@@ -102,6 +119,9 @@ export const videos = [
     "title": "kc0624-03",
     "client": "Hey Harper",
     "category": "Facebook Ads",
+    "categories": [
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/hey-harper-kc0624-03.jpg",
     "src": "/videos/hey-harper-kc0624-03.mp4",
@@ -117,6 +137,9 @@ export const videos = [
     "title": "pov-hoops-alex-video-10",
     "client": "Hey Harper",
     "category": "Facebook Ads",
+    "categories": [
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/hey-harper-pov-hoops-alex-video-10.jpg",
     "src": "/videos/hey-harper-pov-hoops-alex-video-10.mp4",
@@ -132,6 +155,9 @@ export const videos = [
     "title": "stopmotion_2-v2",
     "client": "Hey Harper",
     "category": "Facebook Ads",
+    "categories": [
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/hey-harper-stopmotion_2-v2.jpg",
     "src": "/videos/hey-harper-stopmotion_2-v2.mp4",
@@ -147,6 +173,9 @@ export const videos = [
     "title": "video-3",
     "client": "Hey Harper",
     "category": "Facebook Ads",
+    "categories": [
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/hey-harper-video-3.jpg",
     "src": "/videos/hey-harper-video-3.mp4",
@@ -162,6 +191,9 @@ export const videos = [
     "title": "devisionmedia-1",
     "client": "Dvision Media",
     "category": "YouTube",
+    "categories": [
+      "YouTube"
+    ],
     "orientation": "vertical",
     "poster": "/posters/dvision-media-devisionmedia-1.jpg",
     "src": "/videos/dvision-media-devisionmedia-1.mp4",
@@ -177,6 +209,9 @@ export const videos = [
     "title": "devisionmedia-2",
     "client": "Dvision Media",
     "category": "YouTube",
+    "categories": [
+      "YouTube"
+    ],
     "orientation": "vertical",
     "poster": "/posters/dvision-media-devisionmedia-2.jpg",
     "src": "/videos/dvision-media-devisionmedia-2.mp4",
@@ -192,6 +227,9 @@ export const videos = [
     "title": "devisionmedia-3",
     "client": "Dvision Media",
     "category": "YouTube",
+    "categories": [
+      "YouTube"
+    ],
     "orientation": "vertical",
     "poster": "/posters/dvision-media-devisionmedia-3.jpg",
     "src": "/videos/dvision-media-devisionmedia-3.mp4",
@@ -207,6 +245,9 @@ export const videos = [
     "title": "devisionmedia-4",
     "client": "Dvision Media",
     "category": "YouTube",
+    "categories": [
+      "YouTube"
+    ],
     "orientation": "vertical",
     "poster": "/posters/dvision-media-devisionmedia-4.jpg",
     "src": "/videos/dvision-media-devisionmedia-4.mp4",
@@ -222,6 +263,9 @@ export const videos = [
     "title": "ronrana-1",
     "client": "Investopia",
     "category": "YouTube",
+    "categories": [
+      "YouTube"
+    ],
     "orientation": "vertical",
     "poster": "/posters/investopia-online-ronrana-1.jpg",
     "src": "/videos/investopia-online-ronrana-1.mp4",
@@ -237,6 +281,9 @@ export const videos = [
     "title": "ronrana-3",
     "client": "Investopia",
     "category": "YouTube",
+    "categories": [
+      "YouTube"
+    ],
     "orientation": "vertical",
     "poster": "/posters/investopia-online-ronrana-3.jpg",
     "src": "/videos/investopia-online-ronrana-3.mp4",
@@ -252,6 +299,9 @@ export const videos = [
     "title": "ronrana-4",
     "client": "Investopia",
     "category": "YouTube",
+    "categories": [
+      "YouTube"
+    ],
     "orientation": "vertical",
     "poster": "/posters/investopia-online-ronrana-4.jpg",
     "src": "/videos/investopia-online-ronrana-4.mp4",
@@ -267,6 +317,9 @@ export const videos = [
     "title": "ronrana-5",
     "client": "Investopia",
     "category": "YouTube",
+    "categories": [
+      "YouTube"
+    ],
     "orientation": "vertical",
     "poster": "/posters/investopia-online-ronrana-5.jpg",
     "src": "/videos/investopia-online-ronrana-5.mp4",
@@ -282,6 +335,9 @@ export const videos = [
     "title": "ronrana-6",
     "client": "Investopia",
     "category": "YouTube",
+    "categories": [
+      "YouTube"
+    ],
     "orientation": "vertical",
     "poster": "/posters/investopia-online-ronrana-6.jpg",
     "src": "/videos/investopia-online-ronrana-6.mp4",
@@ -293,40 +349,14 @@ export const videos = [
     ]
   },
   {
-    "id": "8-sheep-organics-juniors-bedtime-lotion",
-    "title": "juniors-bedtime-lotion",
-    "client": "8 Sheep Organics",
-    "category": "Social Media",
-    "orientation": "vertical",
-    "poster": "/posters/8-sheep-organics-juniors-bedtime-lotion.jpg",
-    "src": "/videos/8-sheep-organics-juniors-bedtime-lotion.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "bamboo-ave-1",
-    "title": "1",
-    "client": "Bamboo Ave",
-    "category": "Social Media",
-    "orientation": "vertical",
-    "poster": "/posters/bamboo-ave-1.jpg",
-    "src": "/videos/bamboo-ave-1.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
     "id": "bamboo-ave-2",
     "title": "2",
     "client": "Bamboo Ave",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/bamboo-ave-2.jpg",
     "src": "/videos/bamboo-ave-2.mp4",
@@ -342,6 +372,10 @@ export const videos = [
     "title": "3",
     "client": "Bamboo Ave",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/bamboo-ave-3.jpg",
     "src": "/videos/bamboo-ave-3.mp4",
@@ -357,6 +391,10 @@ export const videos = [
     "title": "4",
     "client": "Bamboo Ave",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/bamboo-ave-4.jpg",
     "src": "/videos/bamboo-ave-4.mp4",
@@ -372,6 +410,10 @@ export const videos = [
     "title": "5",
     "client": "Bamboo Ave",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/bamboo-ave-5.jpg",
     "src": "/videos/bamboo-ave-5.mp4",
@@ -387,6 +429,9 @@ export const videos = [
     "title": "video-1",
     "client": "Crybaby Wax",
     "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
     "orientation": "vertical",
     "poster": "/posters/crybaby-wax-video-1.jpg",
     "src": "/videos/crybaby-wax-video-1.mp4",
@@ -402,6 +447,9 @@ export const videos = [
     "title": "video-2",
     "client": "Crybaby Wax",
     "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
     "orientation": "vertical",
     "poster": "/posters/crybaby-wax-video-2.jpg",
     "src": "/videos/crybaby-wax-video-2.mp4",
@@ -417,6 +465,9 @@ export const videos = [
     "title": "video-3",
     "client": "Crybaby Wax",
     "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
     "orientation": "vertical",
     "poster": "/posters/crybaby-wax-video-3.jpg",
     "src": "/videos/crybaby-wax-video-3.mp4",
@@ -432,6 +483,9 @@ export const videos = [
     "title": "video-4",
     "client": "Crybaby Wax",
     "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
     "orientation": "vertical",
     "poster": "/posters/crybaby-wax-video-4.jpg",
     "src": "/videos/crybaby-wax-video-4.mp4",
@@ -447,6 +501,9 @@ export const videos = [
     "title": "video-5",
     "client": "Crybaby Wax",
     "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
     "orientation": "vertical",
     "poster": "/posters/crybaby-wax-video-5.jpg",
     "src": "/videos/crybaby-wax-video-5.mp4",
@@ -462,6 +519,10 @@ export const videos = [
     "title": "2",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-2.jpg",
     "src": "/videos/elevn-2.mp4",
@@ -477,6 +538,10 @@ export const videos = [
     "title": "3",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-3.jpg",
     "src": "/videos/elevn-3.mp4",
@@ -492,6 +557,10 @@ export const videos = [
     "title": "4",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-4.jpg",
     "src": "/videos/elevn-4.mp4",
@@ -507,6 +576,10 @@ export const videos = [
     "title": "5",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-5.jpg",
     "src": "/videos/elevn-5.mp4",
@@ -522,6 +595,10 @@ export const videos = [
     "title": "6",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-6.jpg",
     "src": "/videos/elevn-6.mp4",
@@ -537,6 +614,10 @@ export const videos = [
     "title": "7",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-7.jpg",
     "src": "/videos/elevn-7.mp4",
@@ -552,6 +633,10 @@ export const videos = [
     "title": "8",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-8.jpg",
     "src": "/videos/elevn-8.mp4",
@@ -567,6 +652,10 @@ export const videos = [
     "title": "9",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-9.jpg",
     "src": "/videos/elevn-9.mp4",
@@ -582,6 +671,10 @@ export const videos = [
     "title": "10",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-10.jpg",
     "src": "/videos/elevn-10.mp4",
@@ -597,6 +690,10 @@ export const videos = [
     "title": "11",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-11.jpg",
     "src": "/videos/elevn-11.mp4",
@@ -612,6 +709,10 @@ export const videos = [
     "title": "12",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-12.jpg",
     "src": "/videos/elevn-12.mp4",
@@ -627,6 +728,10 @@ export const videos = [
     "title": "13",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-13.jpg",
     "src": "/videos/elevn-13.mp4",
@@ -642,6 +747,10 @@ export const videos = [
     "title": "14",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-14.jpg",
     "src": "/videos/elevn-14.mp4",
@@ -657,6 +766,10 @@ export const videos = [
     "title": "15",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-15.jpg",
     "src": "/videos/elevn-15.mp4",
@@ -672,6 +785,10 @@ export const videos = [
     "title": "16",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-16.jpg",
     "src": "/videos/elevn-16.mp4",
@@ -687,6 +804,10 @@ export const videos = [
     "title": "17",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-17.jpg",
     "src": "/videos/elevn-17.mp4",
@@ -702,6 +823,10 @@ export const videos = [
     "title": "18",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-18.jpg",
     "src": "/videos/elevn-18.mp4",
@@ -717,6 +842,10 @@ export const videos = [
     "title": "19",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-19.jpg",
     "src": "/videos/elevn-19.mp4",
@@ -732,6 +861,10 @@ export const videos = [
     "title": "20",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-20.jpg",
     "src": "/videos/elevn-20.mp4",
@@ -747,6 +880,10 @@ export const videos = [
     "title": "21",
     "client": "Elevn",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/elevn-21.jpg",
     "src": "/videos/elevn-21.mp4",
@@ -762,6 +899,9 @@ export const videos = [
     "title": "iboat-1",
     "client": "Iboat NYC",
     "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
     "orientation": "vertical",
     "poster": "/posters/iboatnyc-iboat-1.jpg",
     "src": "/videos/iboatnyc-iboat-1.mp4",
@@ -777,6 +917,9 @@ export const videos = [
     "title": "iboat-2",
     "client": "Iboat NYC",
     "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
     "orientation": "vertical",
     "poster": "/posters/iboatnyc-iboat-2.jpg",
     "src": "/videos/iboatnyc-iboat-2.mp4",
@@ -792,6 +935,9 @@ export const videos = [
     "title": "iboat-3",
     "client": "Iboat NYC",
     "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
     "orientation": "vertical",
     "poster": "/posters/iboatnyc-iboat-3.jpg",
     "src": "/videos/iboatnyc-iboat-3.mp4",
@@ -807,6 +953,9 @@ export const videos = [
     "title": "iboat-4",
     "client": "Iboat NYC",
     "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
     "orientation": "vertical",
     "poster": "/posters/iboatnyc-iboat-4.jpg",
     "src": "/videos/iboatnyc-iboat-4.mp4",
@@ -822,6 +971,10 @@ export const videos = [
     "title": "1",
     "client": "Kloudy",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/kloudy-1.jpg",
     "src": "/videos/kloudy-1.mp4",
@@ -837,6 +990,10 @@ export const videos = [
     "title": "1-set-5",
     "client": "Kloudy",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/kloudy-1-set-5.jpg",
     "src": "/videos/kloudy-1-set-5.mp4",
@@ -852,6 +1009,10 @@ export const videos = [
     "title": "1-set-5-1",
     "client": "Kloudy",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/kloudy-1-set-5-1.jpg",
     "src": "/videos/kloudy-1-set-5-1.mp4",
@@ -867,6 +1028,10 @@ export const videos = [
     "title": "1-set-6",
     "client": "Kloudy",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/kloudy-1-set-6.jpg",
     "src": "/videos/kloudy-1-set-6.mp4",
@@ -882,6 +1047,10 @@ export const videos = [
     "title": "2",
     "client": "Kloudy",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/kloudy-2.jpg",
     "src": "/videos/kloudy-2.mp4",
@@ -897,6 +1066,10 @@ export const videos = [
     "title": "2-set-1",
     "client": "Kloudy",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/kloudy-2-set-1.jpg",
     "src": "/videos/kloudy-2-set-1.mp4",
@@ -912,6 +1085,10 @@ export const videos = [
     "title": "3",
     "client": "Kloudy",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/kloudy-3.jpg",
     "src": "/videos/kloudy-3.mp4",
@@ -927,6 +1104,10 @@ export const videos = [
     "title": "4-set-4",
     "client": "Kloudy",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/kloudy-4-set-4.jpg",
     "src": "/videos/kloudy-4-set-4.mp4",
@@ -942,6 +1123,10 @@ export const videos = [
     "title": "0911",
     "client": "Send a Friend",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/send-a-friend-0911.jpg",
     "src": "/videos/send-a-friend-0911.mp4",
@@ -957,6 +1142,10 @@ export const videos = [
     "title": "video-1",
     "client": "Send a Friend",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/send-a-friend-video-1.jpg",
     "src": "/videos/send-a-friend-video-1.mp4",
@@ -972,6 +1161,10 @@ export const videos = [
     "title": "video-2",
     "client": "Send a Friend",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/send-a-friend-video-2.jpg",
     "src": "/videos/send-a-friend-video-2.mp4",
@@ -987,6 +1180,10 @@ export const videos = [
     "title": "video-3",
     "client": "Send a Friend",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/send-a-friend-video-3.jpg",
     "src": "/videos/send-a-friend-video-3.mp4",
@@ -1002,6 +1199,10 @@ export const videos = [
     "title": "video-4",
     "client": "Send a Friend",
     "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
     "orientation": "vertical",
     "poster": "/posters/send-a-friend-video-4.jpg",
     "src": "/videos/send-a-friend-video-4.mp4",
@@ -1017,6 +1218,9 @@ export const videos = [
     "title": "ai-1",
     "client": "AI Studio",
     "category": "AI Videos",
+    "categories": [
+      "AI Videos"
+    ],
     "orientation": "vertical",
     "poster": "/posters/ai-videos-ai-1.jpg",
     "src": "/videos/ai-videos-ai-1.mp4",
@@ -1032,24 +1236,12 @@ export const videos = [
     "title": "anamariagw-4017687059-20261128_014101",
     "client": "AI Studio",
     "category": "AI Videos",
+    "categories": [
+      "AI Videos"
+    ],
     "orientation": "vertical",
     "poster": "/posters/ai-videos-anamariagw-4017687059-20261128_014101.jpg",
     "src": "/videos/ai-videos-anamariagw-4017687059-20261128_014101.mp4",
-    "description": "AI-assisted product spot blending generative visuals with motion graphics and sound design — impossible scenes, zero shoot budget.",
-    "tags": [
-      "AI",
-      "Product",
-      "Motion"
-    ]
-  },
-  {
-    "id": "ai-videos-atolea-jewelry",
-    "title": "atolea-jewelry",
-    "client": "AI Studio",
-    "category": "AI Videos",
-    "orientation": "vertical",
-    "poster": "/posters/ai-videos-atolea-jewelry.jpg",
-    "src": "/videos/ai-videos-atolea-jewelry.mp4",
     "description": "AI-assisted product spot blending generative visuals with motion graphics and sound design — impossible scenes, zero shoot budget.",
     "tags": [
       "AI",
@@ -1062,6 +1254,9 @@ export const videos = [
     "title": "atolea-jewelry-ad-2",
     "client": "AI Studio",
     "category": "AI Videos",
+    "categories": [
+      "AI Videos"
+    ],
     "orientation": "vertical",
     "poster": "/posters/ai-videos-atolea-jewelry-ad-2.jpg",
     "src": "/videos/ai-videos-atolea-jewelry-ad-2.mp4",
@@ -1077,6 +1272,9 @@ export const videos = [
     "title": "baccarat-rouge-540-perfume-ad",
     "client": "AI Studio",
     "category": "AI Videos",
+    "categories": [
+      "AI Videos"
+    ],
     "orientation": "vertical",
     "poster": "/posters/ai-videos-baccarat-rouge-540-perfume-ad.jpg",
     "src": "/videos/ai-videos-baccarat-rouge-540-perfume-ad.mp4",
@@ -1092,6 +1290,9 @@ export const videos = [
     "title": "beast-go-cordless-blender",
     "client": "AI Studio",
     "category": "AI Videos",
+    "categories": [
+      "AI Videos"
+    ],
     "orientation": "vertical",
     "poster": "/posters/ai-videos-beast-go-cordless-blender.jpg",
     "src": "/videos/ai-videos-beast-go-cordless-blender.mp4",
@@ -1107,6 +1308,9 @@ export const videos = [
     "title": "cerave-facewash-ad",
     "client": "AI Studio",
     "category": "AI Videos",
+    "categories": [
+      "AI Videos"
+    ],
     "orientation": "vertical",
     "poster": "/posters/ai-videos-cerave-facewash-ad.jpg",
     "src": "/videos/ai-videos-cerave-facewash-ad.mp4",
@@ -1122,6 +1326,9 @@ export const videos = [
     "title": "kaylammendez-3809515087-20261013_202734",
     "client": "AI Studio",
     "category": "AI Videos",
+    "categories": [
+      "AI Videos"
+    ],
     "orientation": "vertical",
     "poster": "/posters/ai-videos-kaylammendez-3809515087-20261013_202734.jpg",
     "src": "/videos/ai-videos-kaylammendez-3809515087-20261013_202734.mp4",
@@ -1137,6 +1344,9 @@ export const videos = [
     "title": "lastcrumb-4210482285-20261007_023045",
     "client": "AI Studio",
     "category": "AI Videos",
+    "categories": [
+      "AI Videos"
+    ],
     "orientation": "vertical",
     "poster": "/posters/ai-videos-lastcrumb-4210482285-20261007_023045.jpg",
     "src": "/videos/ai-videos-lastcrumb-4210482285-20261007_023045.mp4",
@@ -1152,6 +1362,9 @@ export const videos = [
     "title": "rhode-peptide-lip-balm",
     "client": "AI Studio",
     "category": "AI Videos",
+    "categories": [
+      "AI Videos"
+    ],
     "orientation": "vertical",
     "poster": "/posters/ai-videos-rhode-peptide-lip-balm.jpg",
     "src": "/videos/ai-videos-rhode-peptide-lip-balm.mp4",
@@ -1167,6 +1380,9 @@ export const videos = [
     "title": "_k-elsie-62962361-20261116_182909",
     "client": "Elsie Realty",
     "category": "Real Estate",
+    "categories": [
+      "Real Estate"
+    ],
     "orientation": "vertical",
     "poster": "/posters/real-estate-_k-elsie-62962361-20261116_182909.jpg",
     "src": "/videos/real-estate-_k-elsie-62962361-20261116_182909.mp4",
@@ -1182,6 +1398,9 @@ export const videos = [
     "title": "_k-elsie-73385311-20250528_172703",
     "client": "Elsie Realty",
     "category": "Real Estate",
+    "categories": [
+      "Real Estate"
+    ],
     "orientation": "vertical",
     "poster": "/posters/real-estate-_k-elsie-73385311-20250528_172703.jpg",
     "src": "/videos/real-estate-_k-elsie-73385311-20250528_172703.mp4",
@@ -1197,6 +1416,9 @@ export const videos = [
     "title": "_k-elsie-86392086-20261015_171614",
     "client": "Elsie Realty",
     "category": "Real Estate",
+    "categories": [
+      "Real Estate"
+    ],
     "orientation": "vertical",
     "poster": "/posters/real-estate-_k-elsie-86392086-20261015_171614.jpg",
     "src": "/videos/real-estate-_k-elsie-86392086-20261015_171614.mp4",
@@ -1212,6 +1434,9 @@ export const videos = [
     "title": "_k-elsie-268061639-20260907_174254",
     "client": "Elsie Realty",
     "category": "Real Estate",
+    "categories": [
+      "Real Estate"
+    ],
     "orientation": "vertical",
     "poster": "/posters/real-estate-_k-elsie-268061639-20260907_174254.jpg",
     "src": "/videos/real-estate-_k-elsie-268061639-20260907_174254.mp4",
@@ -1227,6 +1452,9 @@ export const videos = [
     "title": "_k-elsie-328666820-20260817_161815",
     "client": "Elsie Realty",
     "category": "Real Estate",
+    "categories": [
+      "Real Estate"
+    ],
     "orientation": "vertical",
     "poster": "/posters/real-estate-_k-elsie-328666820-20260817_161815.jpg",
     "src": "/videos/real-estate-_k-elsie-328666820-20260817_161815.mp4",
@@ -1242,6 +1470,9 @@ export const videos = [
     "title": "_k-elsie-893573364-20261106_183630",
     "client": "Elsie Realty",
     "category": "Real Estate",
+    "categories": [
+      "Real Estate"
+    ],
     "orientation": "vertical",
     "poster": "/posters/real-estate-_k-elsie-893573364-20261106_183630.jpg",
     "src": "/videos/real-estate-_k-elsie-893573364-20261106_183630.mp4",
@@ -1257,6 +1488,9 @@ export const videos = [
     "title": "_k-elsie-1216715442-20251208_173253",
     "client": "Elsie Realty",
     "category": "Real Estate",
+    "categories": [
+      "Real Estate"
+    ],
     "orientation": "vertical",
     "poster": "/posters/real-estate-_k-elsie-1216715442-20251208_173253.jpg",
     "src": "/videos/real-estate-_k-elsie-1216715442-20251208_173253.mp4",
@@ -1272,6 +1506,9 @@ export const videos = [
     "title": "_k-elsie-2594065158-20261008_174806",
     "client": "Elsie Realty",
     "category": "Real Estate",
+    "categories": [
+      "Real Estate"
+    ],
     "orientation": "vertical",
     "poster": "/posters/real-estate-_k-elsie-2594065158-20261008_174806.jpg",
     "src": "/videos/real-estate-_k-elsie-2594065158-20261008_174806.mp4",
@@ -1287,6 +1524,9 @@ export const videos = [
     "title": "_k-elsie-2871021874-20260323_163724",
     "client": "Elsie Realty",
     "category": "Real Estate",
+    "categories": [
+      "Real Estate"
+    ],
     "orientation": "vertical",
     "poster": "/posters/real-estate-_k-elsie-2871021874-20260323_163724.jpg",
     "src": "/videos/real-estate-_k-elsie-2871021874-20260323_163724.mp4",
@@ -1302,6 +1542,9 @@ export const videos = [
     "title": "_k-elsie-3690447896-20261019_171135",
     "client": "Elsie Realty",
     "category": "Real Estate",
+    "categories": [
+      "Real Estate"
+    ],
     "orientation": "vertical",
     "poster": "/posters/real-estate-_k-elsie-3690447896-20261019_171135.jpg",
     "src": "/videos/real-estate-_k-elsie-3690447896-20261019_171135.mp4",
@@ -1317,6 +1560,9 @@ export const videos = [
     "title": "_k-elsie-3938464066-20260525_173217",
     "client": "Elsie Realty",
     "category": "Real Estate",
+    "categories": [
+      "Real Estate"
+    ],
     "orientation": "vertical",
     "poster": "/posters/real-estate-_k-elsie-3938464066-20260525_173217.jpg",
     "src": "/videos/real-estate-_k-elsie-3938464066-20260525_173217.mp4",
@@ -1332,6 +1578,9 @@ export const videos = [
     "title": "_k-elsie-4189788861-20261130_174713",
     "client": "Elsie Realty",
     "category": "Real Estate",
+    "categories": [
+      "Real Estate"
+    ],
     "orientation": "vertical",
     "poster": "/posters/real-estate-_k-elsie-4189788861-20261130_174713.jpg",
     "src": "/videos/real-estate-_k-elsie-4189788861-20261130_174713.mp4",
@@ -1347,6 +1596,9 @@ export const videos = [
     "title": "_k-elsie-4245566242-20251222_174632",
     "client": "Elsie Realty",
     "category": "Real Estate",
+    "categories": [
+      "Real Estate"
+    ],
     "orientation": "vertical",
     "poster": "/posters/real-estate-_k-elsie-4245566242-20251222_174632.jpg",
     "src": "/videos/real-estate-_k-elsie-4245566242-20251222_174632.mp4",

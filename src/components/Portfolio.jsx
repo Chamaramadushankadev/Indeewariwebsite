@@ -24,6 +24,7 @@ export default function Portfolio() {
         map.set(video.client, {
           name: video.client,
           category: video.category,
+          categories: video.categories || [video.category],
           videos: [],
         })
       }
@@ -39,7 +40,7 @@ export default function Portfolio() {
         ),
       }))
       .filter((client) => client.videos.length > 0)
-      .filter((client) => category === 'All' || client.category === category)
+      .filter((client) => category === 'All' || client.categories.includes(category))
   }, [category, orientation])
 
   const projectCount = clients.reduce((sum, c) => sum + c.videos.length, 0)
