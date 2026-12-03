@@ -1,31 +1,36 @@
-name: Deploy
+
+name: Deploy Portfolio Website
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
   workflow_dispatch:
 
 concurrency:
-  group: deploy-production
+  group: portfolio-deploy
   cancel-in-progress: false
 
 jobs:
   deploy:
-    name: Deploy to server
     runs-on: ubuntu-latest
+
     steps:
-      - name: Deploy over SSH
-        uses: appleboy/ssh-action@v1.2.0
-        with:
-          host: ${{ secrets.DEPLOY_HOST }}
-          username: ${{ secrets.DEPLOY_USER }}
-          key: ${{ secrets.DEPLOY_SSH_KEY }}
-          port: ${{ secrets.DEPLOY_PORT || 22 }}
-          script_stop: true
-          script: |
-            set -e
-            cd "${{ secrets.DEPLOY_PATH }}"
-            git fetch --prune origin main
-            git reset --hard origin/main
-            docker compose up -d --build --remove-orphans
-            docker image prune -f
+      - name: Deploy to VPS
+        run: |
+          mkdir -p ~/.ssh
+          echo "${{ secrets.EC2_KEY }}" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+
+          ssh-keyscan -H "${{ secrets.EC2_HOST }}" >> ~/.ssh/known_hosts 2>/dev/null
+
+          ssh -i ~/.ssh/deploy_key \
+            -o StrictHostKeyChecking=yes \
+            "${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }}" \
+            "cd /root/portfolio && \
+             git fetch --prune origin main && \
+             git reset --hard origin/main && \
+             docker compose up -d --build --remove-orphans && \
+             docker image prune -f"
+
+          rm -f ~/.ssh/deploy_key
