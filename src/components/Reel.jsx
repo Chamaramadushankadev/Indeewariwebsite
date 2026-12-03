@@ -59,7 +59,6 @@ export default function Reel() {
       moved: false,
     }
     rail.classList.add('is-dragging')
-    e.currentTarget.setPointerCapture?.(e.pointerId)
   }
 
   const onPointerMove = (e) => {
@@ -85,6 +84,16 @@ export default function Reel() {
       }, 0)
     }
   }
+
+  useEffect(() => {
+    const onUp = (e) => endDrag(e)
+    window.addEventListener('pointerup', onUp)
+    window.addEventListener('pointercancel', onUp)
+    return () => {
+      window.removeEventListener('pointerup', onUp)
+      window.removeEventListener('pointercancel', onUp)
+    }
+  }, [])
 
   const onCardClick = (video) => {
     if (suppressClickRef.current) return
@@ -133,6 +142,7 @@ export default function Reel() {
                 aria-hidden={clone ? 'true' : undefined}
               >
                 <button
+                  type="button"
                   className="reel-card"
                   onClick={() => onCardClick(video)}
                   tabIndex={clone ? -1 : 0}
