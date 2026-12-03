@@ -46,15 +46,22 @@ function FeedRow({ row, reverse, onOpen }) {
     if (!rail) return
 
     let raf
+    let started = false
     const step = () => {
       const half = rail.scrollWidth / 2
       if (half > 0) {
+        // Reverse rows start at the middle so they can scroll left without
+        // being clamped at 0.
+        if (!started) {
+          started = true
+          if (reverse) rail.scrollLeft = half
+        }
         if (!pausedRef.current && !dragRef.current.down) {
           rail.scrollLeft += reverse ? -0.5 : 0.5
         }
         if (rail.scrollLeft >= half) {
           rail.scrollLeft -= half
-        } else if (rail.scrollLeft < 0) {
+        } else if (rail.scrollLeft <= 0) {
           rail.scrollLeft += half
         }
       }

@@ -71,7 +71,7 @@ const FOLDER_CONFIG = {
   'Send a Friend': { client: 'Send a Friend', category: 'Social Media' },
   // New batches render into public/videos2 so they can be uploaded separately.
   'Corporate videos': { client: 'Corporate', category: 'Social Media', dir: 'videos2' },
-  'Magnates Media Style': { client: 'Magnates Media', category: 'YouTube', dir: 'videos2' },
+  'Magnates Media Style': { client: 'YouTube', category: 'YouTube', dir: 'videos2' },
   'REI Toolbox': { client: 'REI Toolbox', category: 'YouTube', dir: 'videos2' },
   'Short videos for scroll section': {
     client: 'Short Form',
@@ -99,6 +99,29 @@ const categoriesFor = (client, category) => {
     return [category]
   }
   return [category, 'Facebook Ads']
+}
+
+// Titles that should always appear first for a given client, in this order.
+const TITLE_OVERRIDES = {
+  'Short Form': ['Az Coffee'],
+}
+
+const titleRank = (video) => {
+  const list = TITLE_OVERRIDES[video.client]
+  if (!list) return Infinity
+  const index = list.indexOf(video.title)
+  return index === -1 ? Infinity : index
+}
+
+const compareTitles = (a, b) => {
+  const ra = titleRank(a)
+  const rb = titleRank(b)
+  if (ra !== rb) {
+    if (ra === Infinity) return 1
+    if (rb === Infinity) return -1
+    return ra - rb
+  }
+  return naturalSort(a.title, b.title)
 }
 
 const BASE_CATEGORIES = [
@@ -544,8 +567,8 @@ async function main() {
   entries.sort(
     (a, b) =>
       BASE_CATEGORIES.indexOf(a.category) - BASE_CATEGORIES.indexOf(b.category) ||
-      naturalSort(a.client, b.client) ||
-      naturalSort(a.title, b.title) ||
+      naturalSort(b.client, a.client) ||
+      compareTitles(a, b) ||
       naturalSort(a.id, b.id),
   )
 

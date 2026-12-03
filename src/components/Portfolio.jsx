@@ -164,11 +164,7 @@ export default function Portfolio() {
       {activeClient && (
         <ClientModal
           name={activeClient.name}
-          videos={activeClient.videos.map((video, i) =>
-            i === 0 && activeClient.cover
-              ? { ...video, poster: activeClient.cover }
-              : video,
-          )}
+          videos={activeClient.videos}
           onClose={() => setActiveClient(null)}
           onPlay={(video) => setActiveVideo(video)}
         />

@@ -11,6 +11,9 @@ export const categories = [
 ]
 
 export const clientCovers = {
+  "Corporate": "/posters/covers/corporate-videos.jpg",
+  "REI Toolbox": "/posters/covers/rei-toolbox.jpg",
+  "YouTube": "/posters/covers/youtube.jpg",
   "AI Studio": "/posters/covers/ai-videos.jpg",
   "Bamboo Ave": "/posters/covers/bamboo-ave.jpg",
   "Crybaby Wax": "/posters/covers/crybaby-wax.jpg",
@@ -20,6 +23,7 @@ export const clientCovers = {
   "Iboat NYC": "/posters/covers/iboatnyc.jpg",
   "Investopia": "/posters/covers/investopia-online.jpg",
   "Kloudy": "/posters/covers/kloudy.jpg",
+  "Elsie Realty": "/posters/covers/real-estate.jpg",
   "Send a Friend": "/posters/covers/send-a-friend.jpg"
 }
 
@@ -187,16 +191,16 @@ export const videos = [
     ]
   },
   {
-    "id": "dvision-media-devisionmedia-1",
-    "title": "devisionmedia-1",
-    "client": "Dvision Media",
+    "id": "magnates-media-style-allen-stanford-v2",
+    "title": "Allen Stanford v2",
+    "client": "YouTube",
     "category": "YouTube",
     "categories": [
       "YouTube"
     ],
-    "orientation": "vertical",
-    "poster": "/posters/dvision-media-devisionmedia-1.jpg",
-    "src": "/videos/dvision-media-devisionmedia-1.mp4",
+    "orientation": "horizontal",
+    "poster": "/posters/magnates-media-style-allen-stanford-v2.jpg",
+    "src": "/videos2/magnates-media-style-allen-stanford-v2.mp4",
     "description": "Long-form edit built for retention — clean pacing, polished sound design and graphics that feel premium.",
     "tags": [
       "Long-form",
@@ -205,16 +209,16 @@ export const videos = [
     ]
   },
   {
-    "id": "dvision-media-devisionmedia-2",
-    "title": "devisionmedia-2",
-    "client": "Dvision Media",
+    "id": "magnates-media-style-enron-corporation_rev2",
+    "title": "Enron Corporation_rev2",
+    "client": "YouTube",
     "category": "YouTube",
     "categories": [
       "YouTube"
     ],
-    "orientation": "vertical",
-    "poster": "/posters/dvision-media-devisionmedia-2.jpg",
-    "src": "/videos/dvision-media-devisionmedia-2.mp4",
+    "orientation": "horizontal",
+    "poster": "/posters/magnates-media-style-enron-corporation_rev2.jpg",
+    "src": "/videos2/magnates-media-style-enron-corporation_rev2.mp4",
     "description": "Long-form edit built for retention — clean pacing, polished sound design and graphics that feel premium.",
     "tags": [
       "Long-form",
@@ -223,16 +227,16 @@ export const videos = [
     ]
   },
   {
-    "id": "dvision-media-devisionmedia-3",
-    "title": "devisionmedia-3",
-    "client": "Dvision Media",
+    "id": "youtube-history-of-jagermeister",
+    "title": "History of Jägermeister",
+    "client": "YouTube",
     "category": "YouTube",
     "categories": [
       "YouTube"
     ],
-    "orientation": "vertical",
-    "poster": "/posters/dvision-media-devisionmedia-3.jpg",
-    "src": "/videos/dvision-media-devisionmedia-3.mp4",
+    "orientation": "horizontal",
+    "poster": "/posters/youtube-history-of-jagermeister.jpg",
+    "src": "/videos2/youtube-history-of-jagermeister.mp4",
     "description": "Long-form edit built for retention — clean pacing, polished sound design and graphics that feel premium.",
     "tags": [
       "Long-form",
@@ -241,16 +245,52 @@ export const videos = [
     ]
   },
   {
-    "id": "dvision-media-devisionmedia-4",
-    "title": "devisionmedia-4",
-    "client": "Dvision Media",
+    "id": "youtube-prime",
+    "title": "Prime",
+    "client": "YouTube",
     "category": "YouTube",
     "categories": [
       "YouTube"
     ],
-    "orientation": "vertical",
-    "poster": "/posters/dvision-media-devisionmedia-4.jpg",
-    "src": "/videos/dvision-media-devisionmedia-4.mp4",
+    "orientation": "horizontal",
+    "poster": "/posters/youtube-prime.jpg",
+    "src": "/videos2/youtube-prime.mp4",
+    "description": "Long-form edit built for retention — clean pacing, polished sound design and graphics that feel premium.",
+    "tags": [
+      "Long-form",
+      "Retention",
+      "Sound design"
+    ]
+  },
+  {
+    "id": "magnates-media-style-ronni-chasen-v2",
+    "title": "Ronni Chasen v2",
+    "client": "YouTube",
+    "category": "YouTube",
+    "categories": [
+      "YouTube"
+    ],
+    "orientation": "horizontal",
+    "poster": "/posters/magnates-media-style-ronni-chasen-v2.jpg",
+    "src": "/videos2/magnates-media-style-ronni-chasen-v2.mp4",
+    "description": "Long-form edit built for retention — clean pacing, polished sound design and graphics that feel premium.",
+    "tags": [
+      "Long-form",
+      "Retention",
+      "Sound design"
+    ]
+  },
+  {
+    "id": "rei-toolbox-rei-toolbox",
+    "title": "REI toolbox",
+    "client": "REI Toolbox",
+    "category": "YouTube",
+    "categories": [
+      "YouTube"
+    ],
+    "orientation": "horizontal",
+    "poster": "/posters/rei-toolbox-rei-toolbox.jpg",
+    "src": "/videos2/rei-toolbox-rei-toolbox.mp4",
     "description": "Long-form edit built for retention — clean pacing, polished sound design and graphics that feel premium.",
     "tags": [
       "Long-form",
@@ -349,16 +389,16 @@ export const videos = [
     ]
   },
   {
-    "id": "magnates-media-style-allen-stanford-v2",
-    "title": "Allen Stanford v2",
-    "client": "Magnates Media",
+    "id": "dvision-media-devisionmedia-1",
+    "title": "devisionmedia-1",
+    "client": "Dvision Media",
     "category": "YouTube",
     "categories": [
       "YouTube"
     ],
-    "orientation": "horizontal",
-    "poster": "/posters/magnates-media-style-allen-stanford-v2.jpg",
-    "src": "/videos2/magnates-media-style-allen-stanford-v2.mp4",
+    "orientation": "vertical",
+    "poster": "/posters/dvision-media-devisionmedia-1.jpg",
+    "src": "/videos/dvision-media-devisionmedia-1.mp4",
     "description": "Long-form edit built for retention — clean pacing, polished sound design and graphics that feel premium.",
     "tags": [
       "Long-form",
@@ -367,16 +407,16 @@ export const videos = [
     ]
   },
   {
-    "id": "magnates-media-style-enron-corporation_rev2",
-    "title": "Enron Corporation_rev2",
-    "client": "Magnates Media",
+    "id": "dvision-media-devisionmedia-2",
+    "title": "devisionmedia-2",
+    "client": "Dvision Media",
     "category": "YouTube",
     "categories": [
       "YouTube"
     ],
-    "orientation": "horizontal",
-    "poster": "/posters/magnates-media-style-enron-corporation_rev2.jpg",
-    "src": "/videos2/magnates-media-style-enron-corporation_rev2.mp4",
+    "orientation": "vertical",
+    "poster": "/posters/dvision-media-devisionmedia-2.jpg",
+    "src": "/videos/dvision-media-devisionmedia-2.mp4",
     "description": "Long-form edit built for retention — clean pacing, polished sound design and graphics that feel premium.",
     "tags": [
       "Long-form",
@@ -385,16 +425,16 @@ export const videos = [
     ]
   },
   {
-    "id": "magnates-media-style-ronni-chasen-v2",
-    "title": "Ronni Chasen v2",
-    "client": "Magnates Media",
+    "id": "dvision-media-devisionmedia-3",
+    "title": "devisionmedia-3",
+    "client": "Dvision Media",
     "category": "YouTube",
     "categories": [
       "YouTube"
     ],
-    "orientation": "horizontal",
-    "poster": "/posters/magnates-media-style-ronni-chasen-v2.jpg",
-    "src": "/videos2/magnates-media-style-ronni-chasen-v2.mp4",
+    "orientation": "vertical",
+    "poster": "/posters/dvision-media-devisionmedia-3.jpg",
+    "src": "/videos/dvision-media-devisionmedia-3.mp4",
     "description": "Long-form edit built for retention — clean pacing, polished sound design and graphics that feel premium.",
     "tags": [
       "Long-form",
@@ -403,16 +443,16 @@ export const videos = [
     ]
   },
   {
-    "id": "rei-toolbox-rei-toolbox",
-    "title": "REI toolbox",
-    "client": "REI Toolbox",
+    "id": "dvision-media-devisionmedia-4",
+    "title": "devisionmedia-4",
+    "client": "Dvision Media",
     "category": "YouTube",
     "categories": [
       "YouTube"
     ],
-    "orientation": "horizontal",
-    "poster": "/posters/rei-toolbox-rei-toolbox.jpg",
-    "src": "/videos2/rei-toolbox-rei-toolbox.mp4",
+    "orientation": "vertical",
+    "poster": "/posters/dvision-media-devisionmedia-4.jpg",
+    "src": "/videos/dvision-media-devisionmedia-4.mp4",
     "description": "Long-form edit built for retention — clean pacing, polished sound design and graphics that feel premium.",
     "tags": [
       "Long-form",
@@ -421,53 +461,161 @@ export const videos = [
     ]
   },
   {
-    "id": "youtube-history-of-jagermeister",
-    "title": "History of Jägermeister",
-    "client": "YouTube",
-    "category": "YouTube",
+    "id": "short-videos-for-scroll-section-az-coffee",
+    "title": "Az Coffee",
+    "client": "Short Form",
+    "category": "Social Media",
     "categories": [
-      "YouTube"
+      "Social Media"
     ],
-    "orientation": "horizontal",
-    "poster": "/posters/youtube-history-of-jagermeister.jpg",
-    "src": "/videos2/youtube-history-of-jagermeister.mp4",
-    "description": "Long-form edit built for retention — clean pacing, polished sound design and graphics that feel premium.",
+    "orientation": "vertical",
+    "poster": "/posters/short-videos-for-scroll-section-az-coffee.jpg",
+    "src": "/videos2/short-videos-for-scroll-section-az-coffee.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
-      "Long-form",
-      "Retention",
-      "Sound design"
+      "Reels",
+      "Captions",
+      "Vertical"
     ]
   },
   {
-    "id": "youtube-prime",
-    "title": "Prime",
-    "client": "YouTube",
-    "category": "YouTube",
+    "id": "short-videos-for-scroll-section-_2",
+    "title": "_2",
+    "client": "Short Form",
+    "category": "Social Media",
     "categories": [
-      "YouTube"
+      "Social Media"
     ],
-    "orientation": "horizontal",
-    "poster": "/posters/youtube-prime.jpg",
-    "src": "/videos2/youtube-prime.mp4",
-    "description": "Long-form edit built for retention — clean pacing, polished sound design and graphics that feel premium.",
+    "orientation": "vertical",
+    "poster": "/posters/short-videos-for-scroll-section-_2.jpg",
+    "src": "/videos2/short-videos-for-scroll-section-_2.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
-      "Long-form",
-      "Retention",
-      "Sound design"
+      "Reels",
+      "Captions",
+      "Vertical"
     ]
   },
   {
-    "id": "bamboo-ave-2",
-    "title": "2",
-    "client": "Bamboo Ave",
+    "id": "short-videos-for-scroll-section-1",
+    "title": "1",
+    "client": "Short Form",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/short-videos-for-scroll-section-1.jpg",
+    "src": "/videos2/short-videos-for-scroll-section-1.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "short-videos-for-scroll-section-1-1",
+    "title": "1~1",
+    "client": "Short Form",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/short-videos-for-scroll-section-1-1.jpg",
+    "src": "/videos2/short-videos-for-scroll-section-1-1.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "short-videos-for-scroll-section-ai-tech-video-2",
+    "title": "AI Tech Video 2",
+    "client": "Short Form",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/short-videos-for-scroll-section-ai-tech-video-2.jpg",
+    "src": "/videos2/short-videos-for-scroll-section-ai-tech-video-2.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "short-videos-for-scroll-section-distraction-from-the-devil-1",
+    "title": "Distraction-from-the-devil-1",
+    "client": "Short Form",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/short-videos-for-scroll-section-distraction-from-the-devil-1.jpg",
+    "src": "/videos2/short-videos-for-scroll-section-distraction-from-the-devil-1.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "short-videos-for-scroll-section-tech-video-1",
+    "title": "Tech Video 1",
+    "client": "Short Form",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/short-videos-for-scroll-section-tech-video-1.jpg",
+    "src": "/videos2/short-videos-for-scroll-section-tech-video-1.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "short-videos-for-scroll-section-undalini-fusion-retreat",
+    "title": "undalini Fusion Retreat",
+    "client": "Short Form",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/short-videos-for-scroll-section-undalini-fusion-retreat.jpg",
+    "src": "/videos2/short-videos-for-scroll-section-undalini-fusion-retreat.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "send-a-friend-0911",
+    "title": "0911",
+    "client": "Send a Friend",
     "category": "Social Media",
     "categories": [
       "Social Media",
       "Facebook Ads"
     ],
     "orientation": "vertical",
-    "poster": "/posters/bamboo-ave-2.jpg",
-    "src": "/videos/bamboo-ave-2.mp4",
+    "poster": "/posters/send-a-friend-0911.jpg",
+    "src": "/videos/send-a-friend-0911.mp4",
     "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
       "Reels",
@@ -476,145 +624,17 @@ export const videos = [
     ]
   },
   {
-    "id": "bamboo-ave-3",
-    "title": "3",
-    "client": "Bamboo Ave",
-    "category": "Social Media",
-    "categories": [
-      "Social Media",
-      "Facebook Ads"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/bamboo-ave-3.jpg",
-    "src": "/videos/bamboo-ave-3.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "bamboo-ave-4",
-    "title": "4",
-    "client": "Bamboo Ave",
-    "category": "Social Media",
-    "categories": [
-      "Social Media",
-      "Facebook Ads"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/bamboo-ave-4.jpg",
-    "src": "/videos/bamboo-ave-4.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "bamboo-ave-5",
-    "title": "5",
-    "client": "Bamboo Ave",
-    "category": "Social Media",
-    "categories": [
-      "Social Media",
-      "Facebook Ads"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/bamboo-ave-5.jpg",
-    "src": "/videos/bamboo-ave-5.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "corporate-videos-intro-v2",
-    "title": "Intro v2",
-    "client": "Corporate",
-    "category": "Social Media",
-    "categories": [
-      "Social Media"
-    ],
-    "orientation": "horizontal",
-    "poster": "/posters/corporate-videos-intro-v2.jpg",
-    "src": "/videos2/corporate-videos-intro-v2.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "corporate-videos-payrexx-intro-video",
-    "title": "Payrexx Intro video",
-    "client": "Corporate",
-    "category": "Social Media",
-    "categories": [
-      "Social Media"
-    ],
-    "orientation": "horizontal",
-    "poster": "/posters/corporate-videos-payrexx-intro-video.jpg",
-    "src": "/videos2/corporate-videos-payrexx-intro-video.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "corporate-videos-v3",
-    "title": "v3",
-    "client": "Corporate",
-    "category": "Social Media",
-    "categories": [
-      "Social Media"
-    ],
-    "orientation": "horizontal",
-    "poster": "/posters/corporate-videos-v3.jpg",
-    "src": "/videos2/corporate-videos-v3.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "corporate-videos-webbuzz-promo-video_v2-1",
-    "title": "Webbuzz promo video_v2.1",
-    "client": "Corporate",
-    "category": "Social Media",
-    "categories": [
-      "Social Media"
-    ],
-    "orientation": "horizontal",
-    "poster": "/posters/corporate-videos-webbuzz-promo-video_v2-1.jpg",
-    "src": "/videos2/corporate-videos-webbuzz-promo-video_v2-1.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "crybaby-wax-video-1",
+    "id": "send-a-friend-video-1",
     "title": "video-1",
-    "client": "Crybaby Wax",
+    "client": "Send a Friend",
     "category": "Social Media",
     "categories": [
-      "Social Media"
+      "Social Media",
+      "Facebook Ads"
     ],
     "orientation": "vertical",
-    "poster": "/posters/crybaby-wax-video-1.jpg",
-    "src": "/videos/crybaby-wax-video-1.mp4",
+    "poster": "/posters/send-a-friend-video-1.jpg",
+    "src": "/videos/send-a-friend-video-1.mp4",
     "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
       "Reels",
@@ -623,16 +643,17 @@ export const videos = [
     ]
   },
   {
-    "id": "crybaby-wax-video-2",
+    "id": "send-a-friend-video-2",
     "title": "video-2",
-    "client": "Crybaby Wax",
+    "client": "Send a Friend",
     "category": "Social Media",
     "categories": [
-      "Social Media"
+      "Social Media",
+      "Facebook Ads"
     ],
     "orientation": "vertical",
-    "poster": "/posters/crybaby-wax-video-2.jpg",
-    "src": "/videos/crybaby-wax-video-2.mp4",
+    "poster": "/posters/send-a-friend-video-2.jpg",
+    "src": "/videos/send-a-friend-video-2.mp4",
     "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
       "Reels",
@@ -641,16 +662,17 @@ export const videos = [
     ]
   },
   {
-    "id": "crybaby-wax-video-3",
+    "id": "send-a-friend-video-3",
     "title": "video-3",
-    "client": "Crybaby Wax",
+    "client": "Send a Friend",
     "category": "Social Media",
     "categories": [
-      "Social Media"
+      "Social Media",
+      "Facebook Ads"
     ],
     "orientation": "vertical",
-    "poster": "/posters/crybaby-wax-video-3.jpg",
-    "src": "/videos/crybaby-wax-video-3.mp4",
+    "poster": "/posters/send-a-friend-video-3.jpg",
+    "src": "/videos/send-a-friend-video-3.mp4",
     "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
       "Reels",
@@ -659,16 +681,17 @@ export const videos = [
     ]
   },
   {
-    "id": "crybaby-wax-video-4",
+    "id": "send-a-friend-video-4",
     "title": "video-4",
-    "client": "Crybaby Wax",
+    "client": "Send a Friend",
     "category": "Social Media",
     "categories": [
-      "Social Media"
+      "Social Media",
+      "Facebook Ads"
     ],
     "orientation": "vertical",
-    "poster": "/posters/crybaby-wax-video-4.jpg",
-    "src": "/videos/crybaby-wax-video-4.mp4",
+    "poster": "/posters/send-a-friend-video-4.jpg",
+    "src": "/videos/send-a-friend-video-4.mp4",
     "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
       "Reels",
@@ -677,16 +700,222 @@ export const videos = [
     ]
   },
   {
-    "id": "crybaby-wax-video-5",
-    "title": "video-5",
-    "client": "Crybaby Wax",
+    "id": "kloudy-1",
+    "title": "1",
+    "client": "Kloudy",
+    "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/kloudy-1.jpg",
+    "src": "/videos/kloudy-1.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "kloudy-1-set-5",
+    "title": "1-set-5",
+    "client": "Kloudy",
+    "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/kloudy-1-set-5.jpg",
+    "src": "/videos/kloudy-1-set-5.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "kloudy-1-set-5-1",
+    "title": "1-set-5-1",
+    "client": "Kloudy",
+    "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/kloudy-1-set-5-1.jpg",
+    "src": "/videos/kloudy-1-set-5-1.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "kloudy-1-set-6",
+    "title": "1-set-6",
+    "client": "Kloudy",
+    "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/kloudy-1-set-6.jpg",
+    "src": "/videos/kloudy-1-set-6.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "kloudy-2",
+    "title": "2",
+    "client": "Kloudy",
+    "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/kloudy-2.jpg",
+    "src": "/videos/kloudy-2.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "kloudy-2-set-1",
+    "title": "2-set-1",
+    "client": "Kloudy",
+    "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/kloudy-2-set-1.jpg",
+    "src": "/videos/kloudy-2-set-1.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "kloudy-3",
+    "title": "3",
+    "client": "Kloudy",
+    "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/kloudy-3.jpg",
+    "src": "/videos/kloudy-3.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "kloudy-4-set-4",
+    "title": "4-set-4",
+    "client": "Kloudy",
+    "category": "Social Media",
+    "categories": [
+      "Social Media",
+      "Facebook Ads"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/kloudy-4-set-4.jpg",
+    "src": "/videos/kloudy-4-set-4.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "iboatnyc-iboat-1",
+    "title": "iboat-1",
+    "client": "Iboat NYC",
     "category": "Social Media",
     "categories": [
       "Social Media"
     ],
     "orientation": "vertical",
-    "poster": "/posters/crybaby-wax-video-5.jpg",
-    "src": "/videos/crybaby-wax-video-5.mp4",
+    "poster": "/posters/iboatnyc-iboat-1.jpg",
+    "src": "/videos/iboatnyc-iboat-1.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "iboatnyc-iboat-2",
+    "title": "iboat-2",
+    "client": "Iboat NYC",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/iboatnyc-iboat-2.jpg",
+    "src": "/videos/iboatnyc-iboat-2.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "iboatnyc-iboat-3",
+    "title": "iboat-3",
+    "client": "Iboat NYC",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/iboatnyc-iboat-3.jpg",
+    "src": "/videos/iboatnyc-iboat-3.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "iboatnyc-iboat-4",
+    "title": "iboat-4",
+    "client": "Iboat NYC",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/iboatnyc-iboat-4.jpg",
+    "src": "/videos/iboatnyc-iboat-4.mp4",
     "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
       "Reels",
@@ -1075,260 +1304,16 @@ export const videos = [
     ]
   },
   {
-    "id": "iboatnyc-iboat-1",
-    "title": "iboat-1",
-    "client": "Iboat NYC",
-    "category": "Social Media",
-    "categories": [
-      "Social Media"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/iboatnyc-iboat-1.jpg",
-    "src": "/videos/iboatnyc-iboat-1.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "iboatnyc-iboat-2",
-    "title": "iboat-2",
-    "client": "Iboat NYC",
-    "category": "Social Media",
-    "categories": [
-      "Social Media"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/iboatnyc-iboat-2.jpg",
-    "src": "/videos/iboatnyc-iboat-2.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "iboatnyc-iboat-3",
-    "title": "iboat-3",
-    "client": "Iboat NYC",
-    "category": "Social Media",
-    "categories": [
-      "Social Media"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/iboatnyc-iboat-3.jpg",
-    "src": "/videos/iboatnyc-iboat-3.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "iboatnyc-iboat-4",
-    "title": "iboat-4",
-    "client": "Iboat NYC",
-    "category": "Social Media",
-    "categories": [
-      "Social Media"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/iboatnyc-iboat-4.jpg",
-    "src": "/videos/iboatnyc-iboat-4.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "kloudy-1",
-    "title": "1",
-    "client": "Kloudy",
-    "category": "Social Media",
-    "categories": [
-      "Social Media",
-      "Facebook Ads"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/kloudy-1.jpg",
-    "src": "/videos/kloudy-1.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "kloudy-1-set-5",
-    "title": "1-set-5",
-    "client": "Kloudy",
-    "category": "Social Media",
-    "categories": [
-      "Social Media",
-      "Facebook Ads"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/kloudy-1-set-5.jpg",
-    "src": "/videos/kloudy-1-set-5.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "kloudy-1-set-5-1",
-    "title": "1-set-5-1",
-    "client": "Kloudy",
-    "category": "Social Media",
-    "categories": [
-      "Social Media",
-      "Facebook Ads"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/kloudy-1-set-5-1.jpg",
-    "src": "/videos/kloudy-1-set-5-1.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "kloudy-1-set-6",
-    "title": "1-set-6",
-    "client": "Kloudy",
-    "category": "Social Media",
-    "categories": [
-      "Social Media",
-      "Facebook Ads"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/kloudy-1-set-6.jpg",
-    "src": "/videos/kloudy-1-set-6.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "kloudy-2",
-    "title": "2",
-    "client": "Kloudy",
-    "category": "Social Media",
-    "categories": [
-      "Social Media",
-      "Facebook Ads"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/kloudy-2.jpg",
-    "src": "/videos/kloudy-2.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "kloudy-2-set-1",
-    "title": "2-set-1",
-    "client": "Kloudy",
-    "category": "Social Media",
-    "categories": [
-      "Social Media",
-      "Facebook Ads"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/kloudy-2-set-1.jpg",
-    "src": "/videos/kloudy-2-set-1.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "kloudy-3",
-    "title": "3",
-    "client": "Kloudy",
-    "category": "Social Media",
-    "categories": [
-      "Social Media",
-      "Facebook Ads"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/kloudy-3.jpg",
-    "src": "/videos/kloudy-3.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "kloudy-4-set-4",
-    "title": "4-set-4",
-    "client": "Kloudy",
-    "category": "Social Media",
-    "categories": [
-      "Social Media",
-      "Facebook Ads"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/kloudy-4-set-4.jpg",
-    "src": "/videos/kloudy-4-set-4.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "send-a-friend-0911",
-    "title": "0911",
-    "client": "Send a Friend",
-    "category": "Social Media",
-    "categories": [
-      "Social Media",
-      "Facebook Ads"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/send-a-friend-0911.jpg",
-    "src": "/videos/send-a-friend-0911.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "send-a-friend-video-1",
+    "id": "crybaby-wax-video-1",
     "title": "video-1",
-    "client": "Send a Friend",
+    "client": "Crybaby Wax",
     "category": "Social Media",
     "categories": [
-      "Social Media",
-      "Facebook Ads"
+      "Social Media"
     ],
     "orientation": "vertical",
-    "poster": "/posters/send-a-friend-video-1.jpg",
-    "src": "/videos/send-a-friend-video-1.mp4",
+    "poster": "/posters/crybaby-wax-video-1.jpg",
+    "src": "/videos/crybaby-wax-video-1.mp4",
     "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
       "Reels",
@@ -1337,17 +1322,16 @@ export const videos = [
     ]
   },
   {
-    "id": "send-a-friend-video-2",
+    "id": "crybaby-wax-video-2",
     "title": "video-2",
-    "client": "Send a Friend",
+    "client": "Crybaby Wax",
     "category": "Social Media",
     "categories": [
-      "Social Media",
-      "Facebook Ads"
+      "Social Media"
     ],
     "orientation": "vertical",
-    "poster": "/posters/send-a-friend-video-2.jpg",
-    "src": "/videos/send-a-friend-video-2.mp4",
+    "poster": "/posters/crybaby-wax-video-2.jpg",
+    "src": "/videos/crybaby-wax-video-2.mp4",
     "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
       "Reels",
@@ -1356,17 +1340,16 @@ export const videos = [
     ]
   },
   {
-    "id": "send-a-friend-video-3",
+    "id": "crybaby-wax-video-3",
     "title": "video-3",
-    "client": "Send a Friend",
+    "client": "Crybaby Wax",
     "category": "Social Media",
     "categories": [
-      "Social Media",
-      "Facebook Ads"
+      "Social Media"
     ],
     "orientation": "vertical",
-    "poster": "/posters/send-a-friend-video-3.jpg",
-    "src": "/videos/send-a-friend-video-3.mp4",
+    "poster": "/posters/crybaby-wax-video-3.jpg",
+    "src": "/videos/crybaby-wax-video-3.mp4",
     "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
       "Reels",
@@ -1375,17 +1358,125 @@ export const videos = [
     ]
   },
   {
-    "id": "send-a-friend-video-4",
+    "id": "crybaby-wax-video-4",
     "title": "video-4",
-    "client": "Send a Friend",
+    "client": "Crybaby Wax",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/crybaby-wax-video-4.jpg",
+    "src": "/videos/crybaby-wax-video-4.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "crybaby-wax-video-5",
+    "title": "video-5",
+    "client": "Crybaby Wax",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "vertical",
+    "poster": "/posters/crybaby-wax-video-5.jpg",
+    "src": "/videos/crybaby-wax-video-5.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "corporate-videos-intro-v2",
+    "title": "Intro v2",
+    "client": "Corporate",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "horizontal",
+    "poster": "/posters/corporate-videos-intro-v2.jpg",
+    "src": "/videos2/corporate-videos-intro-v2.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "corporate-videos-payrexx-intro-video",
+    "title": "Payrexx Intro video",
+    "client": "Corporate",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "horizontal",
+    "poster": "/posters/corporate-videos-payrexx-intro-video.jpg",
+    "src": "/videos2/corporate-videos-payrexx-intro-video.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "corporate-videos-v3",
+    "title": "v3",
+    "client": "Corporate",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "horizontal",
+    "poster": "/posters/corporate-videos-v3.jpg",
+    "src": "/videos2/corporate-videos-v3.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "corporate-videos-webbuzz-promo-video_v2-1",
+    "title": "Webbuzz promo video_v2.1",
+    "client": "Corporate",
+    "category": "Social Media",
+    "categories": [
+      "Social Media"
+    ],
+    "orientation": "horizontal",
+    "poster": "/posters/corporate-videos-webbuzz-promo-video_v2-1.jpg",
+    "src": "/videos2/corporate-videos-webbuzz-promo-video_v2-1.mp4",
+    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
+    "tags": [
+      "Reels",
+      "Captions",
+      "Vertical"
+    ]
+  },
+  {
+    "id": "bamboo-ave-2",
+    "title": "2",
+    "client": "Bamboo Ave",
     "category": "Social Media",
     "categories": [
       "Social Media",
       "Facebook Ads"
     ],
     "orientation": "vertical",
-    "poster": "/posters/send-a-friend-video-4.jpg",
-    "src": "/videos/send-a-friend-video-4.mp4",
+    "poster": "/posters/bamboo-ave-2.jpg",
+    "src": "/videos/bamboo-ave-2.mp4",
     "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
       "Reels",
@@ -1394,16 +1485,17 @@ export const videos = [
     ]
   },
   {
-    "id": "short-videos-for-scroll-section-_2",
-    "title": "_2",
-    "client": "Short Form",
+    "id": "bamboo-ave-3",
+    "title": "3",
+    "client": "Bamboo Ave",
     "category": "Social Media",
     "categories": [
-      "Social Media"
+      "Social Media",
+      "Facebook Ads"
     ],
     "orientation": "vertical",
-    "poster": "/posters/short-videos-for-scroll-section-_2.jpg",
-    "src": "/videos2/short-videos-for-scroll-section-_2.mp4",
+    "poster": "/posters/bamboo-ave-3.jpg",
+    "src": "/videos/bamboo-ave-3.mp4",
     "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
       "Reels",
@@ -1412,16 +1504,17 @@ export const videos = [
     ]
   },
   {
-    "id": "short-videos-for-scroll-section-1",
-    "title": "1",
-    "client": "Short Form",
+    "id": "bamboo-ave-4",
+    "title": "4",
+    "client": "Bamboo Ave",
     "category": "Social Media",
     "categories": [
-      "Social Media"
+      "Social Media",
+      "Facebook Ads"
     ],
     "orientation": "vertical",
-    "poster": "/posters/short-videos-for-scroll-section-1.jpg",
-    "src": "/videos2/short-videos-for-scroll-section-1.mp4",
+    "poster": "/posters/bamboo-ave-4.jpg",
+    "src": "/videos/bamboo-ave-4.mp4",
     "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
       "Reels",
@@ -1430,124 +1523,17 @@ export const videos = [
     ]
   },
   {
-    "id": "short-videos-for-scroll-section-1-1",
-    "title": "1~1",
-    "client": "Short Form",
+    "id": "bamboo-ave-5",
+    "title": "5",
+    "client": "Bamboo Ave",
     "category": "Social Media",
     "categories": [
-      "Social Media"
+      "Social Media",
+      "Facebook Ads"
     ],
     "orientation": "vertical",
-    "poster": "/posters/short-videos-for-scroll-section-1-1.jpg",
-    "src": "/videos2/short-videos-for-scroll-section-1-1.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "short-videos-for-scroll-section-ai-tech-video-2",
-    "title": "AI Tech Video 2",
-    "client": "Short Form",
-    "category": "Social Media",
-    "categories": [
-      "Social Media"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/short-videos-for-scroll-section-ai-tech-video-2.jpg",
-    "src": "/videos2/short-videos-for-scroll-section-ai-tech-video-2.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "short-videos-for-scroll-section-az-coffee",
-    "title": "Az Coffee",
-    "client": "Short Form",
-    "category": "Social Media",
-    "categories": [
-      "Social Media"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/short-videos-for-scroll-section-az-coffee.jpg",
-    "src": "/videos2/short-videos-for-scroll-section-az-coffee.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "short-videos-for-scroll-section-distraction-from-the-devil-1",
-    "title": "Distraction-from-the-devil-1",
-    "client": "Short Form",
-    "category": "Social Media",
-    "categories": [
-      "Social Media"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/short-videos-for-scroll-section-distraction-from-the-devil-1.jpg",
-    "src": "/videos2/short-videos-for-scroll-section-distraction-from-the-devil-1.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "short-videos-for-scroll-section-tech-video-1",
-    "title": "Tech Video 1",
-    "client": "Short Form",
-    "category": "Social Media",
-    "categories": [
-      "Social Media"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/short-videos-for-scroll-section-tech-video-1.jpg",
-    "src": "/videos2/short-videos-for-scroll-section-tech-video-1.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "short-videos-for-scroll-section-undalini-fusion-retreat",
-    "title": "undalini Fusion Retreat",
-    "client": "Short Form",
-    "category": "Social Media",
-    "categories": [
-      "Social Media"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/short-videos-for-scroll-section-undalini-fusion-retreat.jpg",
-    "src": "/videos2/short-videos-for-scroll-section-undalini-fusion-retreat.mp4",
-    "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
-    "tags": [
-      "Reels",
-      "Captions",
-      "Vertical"
-    ]
-  },
-  {
-    "id": "short-videos-for-scroll-section-video-1",
-    "title": "Video 1",
-    "client": "Short Form",
-    "category": "Social Media",
-    "categories": [
-      "Social Media"
-    ],
-    "orientation": "vertical",
-    "poster": "/posters/short-videos-for-scroll-section-video-1.jpg",
-    "src": "/videos2/short-videos-for-scroll-section-video-1.mp4",
+    "poster": "/posters/bamboo-ave-5.jpg",
+    "src": "/videos/bamboo-ave-5.mp4",
     "description": "Vertical-first social cut with a fast hook, punchy pacing and captions designed for the feed.",
     "tags": [
       "Reels",
