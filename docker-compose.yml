@@ -3,10 +3,10 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    image: indeewari-portfolio:latest
-    container_name: indeewari-portfolio
+    image: indeewari-portfolio-upwork:latest
+    container_name: indeewari-portfolio-upwork
     ports:
-      - "8090:80"
+      - "8091:80"
     networks:
       - proxy
     restart: unless-stopped
