@@ -192,11 +192,3 @@ const icons = {
     </>
   ),
 }
-
-export const socialIcon = {
-  facebook: 'facebook',
-  youtube: 'youtube',
-  instagram: 'instagram',
-  tiktok: 'tiktok',
-  linkedin: 'linkedin',
-}

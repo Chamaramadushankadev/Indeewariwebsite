@@ -45,8 +45,8 @@ export default function Services() {
                   </span>
                 ))}
               </div>
-              <a href="#contact" className="service-card__link">
-                Start a project
+              <a href="#work" className="service-card__link">
+                See related work
                 <Icon name="arrow" size={16} />
               </a>
             </Reveal>

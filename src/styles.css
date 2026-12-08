@@ -2502,6 +2502,71 @@ a.hero__meta-item:hover {
   align-items: start;
 }
 
+.closing__inner {
+  display: flex;
+  justify-content: center;
+}
+
+.closing__panel {
+  width: 100%;
+  max-width: 720px;
+  padding: clamp(32px, 6vw, 64px);
+  border: 1px solid var(--line-2);
+  border-radius: 28px;
+  background: linear-gradient(170deg, #16130f, #0c0b09);
+  box-shadow: 0 36px 70px -44px #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.closing__title {
+  font-family: 'Sora', sans-serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  margin: 20px 0 0;
+}
+
+.closing__title .serif {
+  font-size: 1.06em;
+}
+
+.closing__lead {
+  color: var(--muted);
+  line-height: 1.75;
+  margin-top: 22px;
+  max-width: 52ch;
+}
+
+.closing__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 34px;
+}
+
+.closing__meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px 28px;
+  margin-top: 34px;
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+  width: 100%;
+}
+
+.closing__meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
 .contact__title {
   font-family: 'Sora', sans-serif;
   font-size: clamp(2rem, 4vw, 3.2rem);
@@ -2849,6 +2914,14 @@ a.contact__detail:hover {
 .footer__socials {
   display: flex;
   gap: 8px;
+}
+
+.footer__availability {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 0.82rem;
+  color: var(--muted);
 }
 
 .footer__bottom {

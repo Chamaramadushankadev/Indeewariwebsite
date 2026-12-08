@@ -20,8 +20,8 @@ export default function Stats() {
               Every project is a partnership built around clear goals, fast
               feedback and content that gets better with each batch.
             </p>
-            <a href="#contact" className="btn btn--dark">
-              Work with me
+            <a href="#work" className="btn btn--dark">
+              View portfolio
               <Icon name="arrow" size={18} />
             </a>
           </div>

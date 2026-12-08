@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { navLinks, profile } from '../data/site.js'
+import { navLinks } from '../data/site.js'
 import { Icon } from './Icons.jsx'
 
 export default function Nav() {
@@ -39,8 +39,8 @@ export default function Nav() {
         </nav>
 
         <div className="nav__actions">
-          <a href="#contact" className="btn btn--small nav__cta">
-            Let&apos;s talk
+          <a href="#work" className="btn btn--small nav__cta">
+            View work
             <Icon name="arrow" size={16} />
           </a>
           <button
@@ -69,9 +69,8 @@ export default function Nav() {
           ))}
         </nav>
         <div className="mobile-menu__foot">
-          <a href={`mailto:${profile.email}`}>{profile.email}</a>
-          <a href="#contact" className="btn" onClick={() => setOpen(false)}>
-            Start a project
+          <a href="#work" className="btn" onClick={() => setOpen(false)}>
+            Explore the portfolio
             <Icon name="arrow" size={16} />
           </a>
         </div>

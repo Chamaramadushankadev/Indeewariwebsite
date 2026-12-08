@@ -27,20 +27,20 @@ export default function Hero() {
               View my work
               <Icon name="arrow" size={18} />
             </a>
-            <a href="#contact" className="btn btn--ghost">
-              Book a call
+            <a href="#reel" className="btn btn--ghost">
+              Watch showreel
             </a>
           </div>
 
           <div className="hero__meta">
-            <a href={`mailto:${profile.email}`} className="hero__meta-item">
-              <Icon name="mail" size={17} />
-              {profile.email}
-            </a>
             <span className="hero__meta-item">
               <Icon name="pin" size={17} />
               {profile.location}
             </span>
+            <a href="#work" className="hero__meta-item">
+              <Icon name="arrow" size={17} />
+              Explore the portfolio
+            </a>
           </div>
         </div>
 

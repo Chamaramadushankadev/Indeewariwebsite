@@ -3,10 +3,6 @@
 // Edit your personal details here. Everything on the site reads from this file.
 // ---------------------------------------------------------------------------
 
-// Optional: paste a Formspree (or compatible) endpoint to make the contact
-// form send real emails. Leave empty to keep the built-in demo behaviour.
-export const formEndpoint = ''
-
 export const profile = {
   name: 'Indeewari Ranasinghe',
   firstName: 'Indeewari',
@@ -14,24 +10,15 @@ export const profile = {
   tagline: 'Social media strategy and video editing that turn attention into growth.',
   intro:
     'I help brands and creators turn social video into a measurable growth channel — pairing scroll-stopping edits with the strategy, content management and creative testing that make content perform.',
-  email: 'hello@indeewariranasinghe.com',
-  phone: '+94 76 123 4567',
   location: 'Colombo, Sri Lanka',
-  availability: 'Available for freelance projects',
-  socials: {
-    facebook: 'https://facebook.com',
-    youtube: 'https://youtube.com',
-    instagram: 'https://instagram.com',
-    tiktok: 'https://tiktok.com',
-    linkedin: 'https://linkedin.com',
-  },
+  availability: 'Available for projects on Upwork',
 }
 
 export const navLinks = [
   { label: 'Work', href: '#work' },
   { label: 'Services', href: '#services' },
   { label: 'About', href: '#about' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Showreel', href: '#reel' },
 ]
 
 export const platforms = [

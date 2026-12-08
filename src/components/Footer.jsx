@@ -1,5 +1,5 @@
 import { navLinks, profile } from '../data/site.js'
-import { Icon, socialIcon } from './Icons.jsx'
+import { Icon } from './Icons.jsx'
 
 export default function Footer() {
   const year = new Date().getFullYear()
@@ -31,23 +31,12 @@ export default function Footer() {
                 {link.label}
               </a>
             ))}
-            <a href={`mailto:${profile.email}`}>Email</a>
           </nav>
 
-          <div className="footer__socials">
-            {Object.entries(profile.socials).map(([key, href]) => (
-              <a
-                key={key}
-                href={href}
-                target="_blank"
-                rel="noreferrer"
-                aria-label={key}
-                className="social-btn social-btn--sm"
-              >
-                <Icon name={socialIcon[key]} size={16} />
-              </a>
-            ))}
-          </div>
+          <span className="footer__availability">
+            <span className="status-dot" />
+            {profile.availability}
+          </span>
         </div>
 
         <div className="footer__bottom">

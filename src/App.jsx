@@ -9,7 +9,7 @@ import About from './components/About.jsx'
 import Process from './components/Process.jsx'
 import Stats from './components/Stats.jsx'
 import Testimonials from './components/Testimonials.jsx'
-import Contact from './components/Contact.jsx'
+import Closing from './components/Closing.jsx'
 import Footer from './components/Footer.jsx'
 
 export default function App() {
@@ -27,7 +27,7 @@ export default function App() {
         <Process />
         <Stats />
         <Testimonials />
-        <Contact />
+        <Closing />
       </main>
       <Footer />
     </div>
