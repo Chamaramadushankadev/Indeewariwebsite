@@ -27,7 +27,7 @@ jobs:
           ssh -i ~/.ssh/deploy_key \
             -o StrictHostKeyChecking=yes \
             "${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }}" \
-            "cd /root/portfolio && \
+            "cd /root/portfolios/indeewari-upwork && \
              git fetch --prune origin indeewari-upwork && \
              git reset --hard origin/indeewari-upwork && \
              COMPOSE_PROJECT_NAME=indeewari-upwork docker compose up -d --build --remove-orphans && \
