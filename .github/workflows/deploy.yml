@@ -4,7 +4,7 @@ name: Deploy Portfolio Website
 on:
   push:
     branches:
-      - main
+      - chamara-main
   workflow_dispatch:
 
 concurrency:
@@ -27,10 +27,10 @@ jobs:
           ssh -i ~/.ssh/deploy_key \
             -o StrictHostKeyChecking=yes \
             "${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }}" \
-            "cd /root/portfolio && \
-             git fetch --prune origin main && \
-             git reset --hard origin/main && \
-             docker compose up -d --build --remove-orphans && \
+            "cd /root/portfolios/chamara-main && \
+             git fetch --prune origin chamara-main && \
+             git reset --hard origin/chamara-main && \
+             COMPOSE_PROJECT_NAME=chamara-main docker compose up -d --build --remove-orphans && \
              docker image prune -f"
 
           rm -f ~/.ssh/deploy_key

@@ -1,12 +1,14 @@
+name: chamara-main
+
 services:
   web:
     build:
       context: .
       dockerfile: Dockerfile
-    image: indeewari-portfolio:latest
-    container_name: indeewari-portfolio
+    image: chamara-portfolio-main:latest
+    container_name: chamara-portfolio-main
     ports:
-      - "8090:80"
+      - "8092:80"
     networks:
       - proxy
     restart: unless-stopped
