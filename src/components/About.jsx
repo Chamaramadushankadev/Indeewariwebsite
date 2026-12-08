@@ -44,7 +44,7 @@ export default function About() {
                 />
               ) : (
                 <div className="about__monogram" aria-hidden="true">
-                  <span className="about__monogram-cm">IR</span>
+                  <span className="about__monogram-cm">CM</span>
                   <span className="about__monogram-role">
                     Video Editor
                     <br />

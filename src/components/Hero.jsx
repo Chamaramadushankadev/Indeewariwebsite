@@ -56,7 +56,7 @@ export default function Hero() {
                 />
               ) : (
                 <div className="portrait__fallback" aria-hidden="true">
-                  <span className="portrait__monogram">IR</span>
+                  <span className="portrait__monogram">CM</span>
                   <span className="portrait__role">
                     Video Editor
                     <br />
