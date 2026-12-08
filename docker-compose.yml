@@ -1,14 +1,14 @@
-name: indeewari-upwork
+name: chamara-upwork
 
 services:
   web:
     build:
       context: .
       dockerfile: Dockerfile
-    image: indeewari-portfolio-upwork:latest
-    container_name: indeewari-portfolio-upwork
+    image: chamara-portfolio-upwork:latest
+    container_name: chamara-portfolio-upwork
     ports:
-      - "8091:80"
+      - "8093:80"
     networks:
       - proxy
     restart: unless-stopped

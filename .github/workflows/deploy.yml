@@ -4,7 +4,7 @@ name: Deploy Portfolio Website
 on:
   push:
     branches:
-      - indeewari-upwork
+      - chamara-upwork
   workflow_dispatch:
 
 concurrency:
@@ -27,10 +27,10 @@ jobs:
           ssh -i ~/.ssh/deploy_key \
             -o StrictHostKeyChecking=yes \
             "${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }}" \
-            "cd /root/portfolio && \
-             git fetch --prune origin indeewari-upwork && \
-             git reset --hard origin/indeewari-upwork && \
-             COMPOSE_PROJECT_NAME=indeewari-upwork docker compose up -d --build --remove-orphans && \
+            "cd /root/portfolios/chamara-upwork && \
+             git fetch --prune origin chamara-upwork && \
+             git reset --hard origin/chamara-upwork && \
+             COMPOSE_PROJECT_NAME=chamara-upwork docker compose up -d --build --remove-orphans && \
              docker image prune -f"
 
           rm -f ~/.ssh/deploy_key
