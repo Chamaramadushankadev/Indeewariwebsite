@@ -1,10 +1,12 @@
+name: indeewari-main
+
 services:
   web:
     build:
       context: .
       dockerfile: Dockerfile
-    image: indeewari-portfolio:latest
-    container_name: indeewari-portfolio
+    image: indeewari-portfolio-main:latest
+    container_name: indeewari-portfolio-main
     ports:
       - "8090:80"
     networks:
