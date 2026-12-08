@@ -30,7 +30,7 @@ jobs:
             "cd /root/portfolio && \
              git fetch --prune origin upwork_indeewari && \
              git reset --hard origin/upwork_indeewari && \
-             docker compose up -d --build --remove-orphans && \
+             COMPOSE_PROJECT_NAME=indeewari-upwork docker compose up -d --build --remove-orphans && \
              docker image prune -f"
 
           rm -f ~/.ssh/deploy_key

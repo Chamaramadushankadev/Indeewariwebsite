@@ -1,3 +1,5 @@
+name: indeewari-upwork
+
 services:
   web:
     build:
