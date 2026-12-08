@@ -1203,7 +1203,6 @@ a.hero__meta-item:hover {
   background: none;
   color: inherit;
   text-align: left;
-  cursor: pointer;
   border-radius: 18px;
 }
 
@@ -1249,10 +1248,9 @@ a.hero__meta-item:hover {
   position: absolute;
   top: 12px;
   left: 12px;
-  right: 12px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 8px;
 }
 
@@ -1334,6 +1332,80 @@ a.hero__meta-item:hover {
 .video-card__client {
   font-size: 0.76rem;
   color: rgba(255, 255, 255, 0.6);
+}
+
+.video-card__open {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border: none;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 18px;
+}
+
+.video-card__body {
+  pointer-events: none;
+  z-index: 3;
+}
+
+.video-card__copy {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(8, 8, 7, 0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #efe9dd;
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition:
+    opacity 0.3s,
+    transform 0.3s var(--ease),
+    color 0.3s,
+    border-color 0.3s,
+    background 0.3s;
+}
+
+.video-card:hover .video-card__copy,
+.video-card__copy:focus-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.video-card__copy:hover {
+  color: var(--gold-soft);
+  border-color: var(--gold);
+}
+
+.video-card__copy.is-copied {
+  opacity: 1;
+  transform: translateY(0);
+  color: #1a1206;
+  background: var(--gold);
+  border-color: transparent;
+}
+
+.video-card__copy svg {
+  flex-shrink: 0;
+}
+
+@media (hover: none) {
+  .video-card__copy {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 /* --------------------------------------------------------------------------
@@ -1542,6 +1614,51 @@ a.hero__meta-item:hover {
   font-size: 1.6rem;
   letter-spacing: -0.02em;
   margin: 7px 0 6px;
+}
+
+.client-modal__head-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.client-modal__head-row h3 {
+  margin: 7px 0 6px;
+}
+
+.client-modal__copy {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.74rem;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition:
+    color 0.3s,
+    border-color 0.3s,
+    background 0.3s;
+}
+
+.client-modal__copy:hover {
+  color: var(--gold-soft);
+  border-color: var(--gold);
+}
+
+.client-modal__copy.is-copied {
+  color: #1a1206;
+  background: var(--gold);
+  border-color: transparent;
+}
+
+.client-modal__copy svg {
+  flex-shrink: 0;
 }
 
 .client-modal__head p {
