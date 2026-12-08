@@ -23,10 +23,10 @@ export default function Nav() {
   return (
     <header className={`nav ${scrolled ? 'nav--scrolled' : ''}`}>
       <div className="nav__inner container">
-        <a href="#top" className="logo" aria-label="Indeewari Ranasinghe — home">
-          <span className="logo__mark">IR</span>
+        <a href="#top" className="logo" aria-label="Chamara Madushanka — home">
+          <span className="logo__mark">CM</span>
           <span className="logo__text">
-            Indeewari<span className="logo__dot">.</span>
+            Chamara<span className="logo__dot">.</span>
           </span>
         </a>
 

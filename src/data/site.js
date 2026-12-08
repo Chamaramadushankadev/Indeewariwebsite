@@ -8,8 +8,8 @@
 export const formEndpoint = ''
 
 export const profile = {
-  name: 'Indeewari Ranasinghe',
-  firstName: 'Indeewari',
+  name: 'Chamara Madushanka',
+  firstName: 'Chamara',
   role: 'Video Editor & Social Media Strategist',
   tagline: 'Social media strategy and video editing that turn attention into growth.',
   intro:
@@ -192,14 +192,14 @@ export const testimonials = [
     role: 'Founder, Bloom Skincare',
     initials: 'AP',
     quote:
-      'Indeewari did more than edit our ads — she rebuilt how we approach creative. The hooks and variants she delivered cut our cost per result and finally made our paid social feel on-brand.',
+      'Chamara did more than edit our ads — he rebuilt how we approach creative. The hooks and variants he delivered cut our cost per result and finally made our paid social feel on-brand.',
   },
   {
     name: 'Thomas Reid',
     role: 'YouTube Creator · 480K subs',
     initials: 'TR',
     quote:
-      'Our retention curve changed the moment we started working together. She thinks like a strategist and edits like a perfectionist — a rare combination.',
+      'Our retention curve changed the moment we started working together. He thinks like a strategist and edits like a perfectionist — a rare combination.',
   },
   {
     name: 'Nimal Fernando',

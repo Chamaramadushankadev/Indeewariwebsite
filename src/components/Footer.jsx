@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="container">
         <div className="footer__top">
           <a href="#top" className="footer__wordmark" aria-label="Back to top">
-            Indeewari<span>.</span>
+            Chamara<span>.</span>
           </a>
           <a href="#top" className="footer__top-btn">
             Back to top
