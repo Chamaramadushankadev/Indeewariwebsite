@@ -14,7 +14,7 @@ export const profile = {
   tagline: 'Social media strategy and video editing that turn attention into growth.',
   intro:
     'I help brands and creators turn social video into a measurable growth channel — pairing scroll-stopping edits with the strategy, content management and creative testing that make content perform.',
-  email: 'hello@indeewariranasinghe.com',
+  email: 'hello@chamaramadushanka.space',
   phone: '+94 76 123 4567',
   location: 'Colombo, Sri Lanka',
   availability: 'Available for freelance projects',
