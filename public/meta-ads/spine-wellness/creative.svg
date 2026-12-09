@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350" role="img" aria-label="Spine &amp; Wellness ad creative placeholder">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1208"/><stop offset="0.5" stop-color="#2a1c0b"/><stop offset="1" stop-color="#0c0b09"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.28" r="0.6"><stop offset="0" stop-color="#e7b45a" stop-opacity="0.35"/><stop offset="1" stop-color="#e7b45a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1080" height="1350" fill="url(#g)"/>
+<rect width="1080" height="1350" fill="url(#glow)"/>
+<rect x="0" y="0" width="1080" height="96" fill="#00000033"/>
+<circle cx="64" cy="48" r="26" fill="#e7b45a"/>
+<text x="64" y="56" text-anchor="middle" font-family="Sora,Arial,sans-serif" font-size="22" font-weight="800" fill="#1a1206">CM</text>
+<text x="108" y="44" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700" fill="#f5f2ea">Spine &amp; Wellness</text>
+<text x="108" y="72" font-family="Inter,Arial,sans-serif" font-size="17" fill="#b9b2a5">Sponsored · Lead Gen · Healthcare</text>
+<text x="64" y="470" font-family="Inter,Arial,sans-serif" font-size="26" letter-spacing="6" fill="#e7b45a">AD CREATIVE</text>
+<text x="64" y="560" font-family="Sora,Arial,sans-serif" font-size="86" font-weight="800" fill="#f5f2ea">Your scroll-</text>
+<text x="64" y="652" font-family="Sora,Arial,sans-serif" font-size="86" font-weight="800" fill="#f5f2ea">stopping</text>
+<text x="64" y="744" font-family="Sora,Arial,sans-serif" font-size="86" font-weight="800" fill="#e7b45a">creative here</text>
+<text x="64" y="812" font-family="Inter,Arial,sans-serif" font-size="28" fill="#b9b2a5">Replace this with a real ad from the account.</text>
+<rect x="64" y="930" width="300" height="86" rx="43" fill="#e7b45a"/>
+<text x="214" y="983" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#1a1206">Shop now</text>
+<text x="1016" y="1310" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="18" fill="#6b6355">Placeholder · 1080 × 1350</text>
+</svg>

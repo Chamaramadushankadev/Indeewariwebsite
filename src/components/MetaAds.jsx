@@ -1,0 +1,154 @@
+import { useEffect, useState } from 'react'
+import { metaAdsCases } from '../data/metaAds.js'
+import { Icon } from './Icons.jsx'
+import { Reveal } from './Reveal.jsx'
+
+function MetaCaseModal({ item, onClose }) {
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key === 'Escape') onClose()
+    }
+    document.addEventListener('keydown', onKey)
+    const prev = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    return () => {
+      document.removeEventListener('keydown', onKey)
+      document.body.style.overflow = prev
+    }
+  }, [onClose])
+
+  return (
+    <div className="modal meta-modal" role="dialog" aria-modal="true" aria-label={`${item.client} Meta ads case study`}>
+      <button className="modal__backdrop" onClick={onClose} aria-label="Close" />
+      <div className="modal__panel meta-modal__panel">
+        <button className="modal__close" onClick={onClose} aria-label="Close">
+          <Icon name="close" size={20} />
+        </button>
+
+        <div className="meta-modal__head">
+          <span className="modal__cat">Meta Ads case study</span>
+          <h3>{item.client}</h3>
+          <p className="meta-modal__industry">
+            {item.industry} · {item.markets}
+          </p>
+        </div>
+
+        <div className="meta-modal__metrics">
+          {item.results.map((r) => (
+            <div key={r.label} className="meta-metric">
+              <span className="meta-metric__value">{r.value}</span>
+              <span className="meta-metric__label">{r.label}</span>
+            </div>
+          ))}
+        </div>
+
+        <div className="meta-modal__proof">
+          {item.proof.map((p) => (
+            <figure key={p.src} className="meta-proof">
+              <img src={p.src} alt={`${item.client} — ${p.label}`} loading="lazy" />
+              <figcaption>{p.label}</figcaption>
+            </figure>
+          ))}
+        </div>
+
+        <div className="meta-modal__body">
+          <section>
+            <h4>The challenge</h4>
+            <p>{item.challenge}</p>
+          </section>
+          <section>
+            <h4>The objective</h4>
+            <p>{item.objective}</p>
+          </section>
+          <section>
+            <h4>What we did</h4>
+            <ul>
+              {item.approach.map((step) => (
+                <li key={step}>
+                  <span className="meta-modal__bullet">
+                    <Icon name="check" size={13} />
+                  </span>
+                  {step}
+                </li>
+              ))}
+            </ul>
+          </section>
+        </div>
+
+        <p className="meta-modal__note">
+          Placeholder visuals — swap the files in <code>public/meta-ads/{item.id}/</code>{' '}
+          with your real Meta Ads screenshots.
+        </p>
+      </div>
+    </div>
+  )
+}
+
+export default function MetaAds() {
+  const [active, setActive] = useState(null)
+
+  return (
+    <section className="section meta" id="meta-ads">
+      <div className="container">
+        <div className="section-head">
+          <div>
+            <span className="eyebrow">
+              <span className="eyebrow__line" />
+              Facebook &amp; Instagram ads
+            </span>
+            <h2 className="section-title">
+              Meta Ads that turn spend into{' '}
+              <span className="serif serif--gold">revenue.</span>
+            </h2>
+          </div>
+          <p className="section-sub">
+            Selected Facebook and Instagram ads case studies — full-funnel
+            structure, creative testing and retargeting built around ROAS and
+            cost per result.
+          </p>
+        </div>
+
+        <div className="meta__grid">
+          {metaAdsCases.map((item, i) => (
+            <Reveal key={item.id} delay={i * 60} className="meta-card">
+              <button
+                type="button"
+                className="meta-card__media"
+                onClick={() => setActive(item)}
+                aria-label={`Open ${item.client} case study`}
+              >
+                <img src={item.proof[0].src} alt="" loading="lazy" />
+                <span className="meta-card__badge">Meta Ads</span>
+              </button>
+              <div className="meta-card__body">
+                <div className="meta-card__head">
+                  <h3>{item.client}</h3>
+                  <span>{item.industry}</span>
+                </div>
+                <p className="meta-card__tagline">{item.tagline}</p>
+                <div className="meta-card__metrics">
+                  {item.results.slice(0, 3).map((r) => (
+                    <div key={r.label} className="meta-card__metric">
+                      <strong>{r.value}</strong>
+                      <small>{r.label}</small>
+                    </div>
+                  ))}
+                </div>
+                <button
+                  type="button"
+                  className="meta-card__link"
+                  onClick={() => setActive(item)}
+                >
+                  View case study
+                  <Icon name="arrow" size={16} />
+                </button>
+              </div>
+            </Reveal>
+          ))}
+        </div>
+      </div>
+
+      {active && <MetaCaseModal item={active} onClose={() => setActive(null)} />}
+    </section>
+  )
+}
