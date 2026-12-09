@@ -78,8 +78,8 @@ export const services = [
     number: '04',
     title: 'Reels & Short-Form Video',
     description:
-      'Platform-native Reels, Shorts and TikToks built for retention — hooks, pacing and captions tailored to each feed.',
-    tags: ['Reels', 'Shorts', 'TikTok'],
+      'Platform-native Reels, Shorts and TikToks built for retention — hooks, pacing, captions and AI-assisted editing tailored to each feed.',
+    tags: ['Reels', 'Shorts', 'TikTok', 'AI video editing'],
     featured: false,
   },
   {
