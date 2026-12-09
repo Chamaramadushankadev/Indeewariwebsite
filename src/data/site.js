@@ -38,7 +38,7 @@ export const stats = [
   { value: '$25M', label: 'Revenue generated' },
   { value: '15k+', label: 'Ad & video assets delivered' },
   { value: '60+', label: 'Brands & creators' },
-  { value: '25M+', label: 'Paid & organic reach' },
+  { value: '70M+', label: 'Paid & organic reach' },
 ]
 
 export const services = [
