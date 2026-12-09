@@ -16,8 +16,8 @@ export default function Hero() {
           </span>
 
           <h1 className="hero__title">
-            Social media strategy and video editing that turn attention into{' '}
-            <em className="serif serif--gold">measurable growth.</em>
+            Social media marketing, Meta ads and video editing that turn
+            attention into <em className="serif serif--gold">measurable growth.</em>
           </h1>
 
           <p className="hero__lead">{profile.intro}</p>
@@ -58,9 +58,9 @@ export default function Hero() {
                 <div className="portrait__fallback" aria-hidden="true">
                   <span className="portrait__monogram">CM</span>
                   <span className="portrait__role">
-                    Video Editor
+                    Social Media Marketer
                     <br />
-                    &amp; Social Media Strategist
+                    &amp; Video Editor
                   </span>
                 </div>
               )}

@@ -22,14 +22,14 @@ export default function About() {
               About me
             </span>
             <h2 className="section-title">
-              The strategist behind the <span className="serif serif--gold">cuts.</span>
+              The marketer behind the <span className="serif serif--gold">scroll.</span>
             </h2>
           </div>
           <p className="section-sub">
-            I&apos;m {profile.firstName}, a video editor and social media
-            strategist based in {profile.location}. I help brands and creators
-            turn social video into a repeatable growth channel — not a one-off
-            content sprint.
+            I&apos;m {profile.firstName}, a social media marketer, Meta ads
+            specialist and video editor based in {profile.location}. I help
+            brands turn their social channels and paid campaigns into a reliable
+            growth channel.
           </p>
         </div>
 
@@ -46,9 +46,9 @@ export default function About() {
                 <div className="about__monogram" aria-hidden="true">
                   <span className="about__monogram-cm">CM</span>
                   <span className="about__monogram-role">
-                    Video Editor
+                    Social Media Marketer
                     <br />
-                    &amp; Social Media Strategist
+                    &amp; Video Editor
                   </span>
                 </div>
               )}
@@ -62,14 +62,16 @@ export default function About() {
           <div className="about__content">
             <Reveal className="about__lede">
               <p>
-                Over the last five years I&apos;ve edited thousands of videos for
-                e-commerce brands, coaches, YouTubers and real estate teams. My
-                focus is pairing strong storytelling with the hooks, structure
-                and testing that make social content perform.
+                Over the last five years I&apos;ve planned social content, run
+                Meta ad campaigns and edited thousands of videos for e-commerce
+                brands, coaches and creators. My focus is pairing sharp creative
+                with the strategy and testing that make social media and paid
+                ads perform.
               </p>
               <blockquote className="about__quote">
-                “Great social video isn&apos;t luck. It&apos;s a clear hook, a
-                reason to keep watching, and a strategy behind every cut.”
+                “Great social media isn&apos;t luck. It&apos;s a clear message, a
+                hook people stop for, and a strategy behind every post and every
+                ad.”
               </blockquote>
             </Reveal>
 

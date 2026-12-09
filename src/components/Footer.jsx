@@ -21,8 +21,8 @@ export default function Footer() {
 
         <div className="footer__mid">
           <p className="footer__tagline">
-            Video editor &amp; social media strategist crafting content that stops
-            the scroll and drives growth.
+            Social media marketer, Meta ads specialist and video editor crafting
+            content that stops the scroll and drives growth.
           </p>
 
           <nav className="footer__nav" aria-label="Footer">

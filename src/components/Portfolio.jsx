@@ -156,8 +156,8 @@ export default function Portfolio() {
             </h2>
           </div>
           <p className="section-sub">
-            A mix of vertical and horizontal work across paid social, YouTube,
-            AI and real estate. Pick a client to see the full collection.
+            A mix of social media campaigns, Meta ad creatives and video edits.
+            Pick a client to see the full collection.
           </p>
         </div>
 

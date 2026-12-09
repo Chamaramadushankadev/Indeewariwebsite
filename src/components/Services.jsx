@@ -17,9 +17,9 @@ export default function Services() {
             </h2>
           </div>
           <p className="section-sub">
-            From social media management and paid social to cinematic brand films
-            — every frame is planned around attention, trust and the action you
-            want people to take.
+            From social media marketing and Meta ads to scroll-stopping video
+            editing — every asset is planned around attention, trust and the
+            action you want people to take.
           </p>
         </div>
 
