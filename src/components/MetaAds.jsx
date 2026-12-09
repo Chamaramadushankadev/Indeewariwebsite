@@ -33,6 +33,7 @@ function MetaCaseModal({ item, onClose }) {
           </p>
         </div>
 
+        <h4 className="meta-modal__metrics-title">Results</h4>
         <div className="meta-modal__metrics">
           {item.results.map((r) => (
             <div key={r.label} className="meta-metric">

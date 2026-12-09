@@ -3101,11 +3101,20 @@ a.contact__detail:hover {
   font-size: 0.85rem;
 }
 
+.meta-modal__metrics-title {
+  margin: 24px 0 0;
+  color: var(--gold);
+  font-family: 'Sora', sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
 .meta-modal__metrics {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   gap: 12px;
-  margin-top: 22px;
+  margin-top: 12px;
 }
 
 .meta-metric {
@@ -3132,8 +3141,8 @@ a.contact__detail:hover {
 
 .meta-modal__proof {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 14px;
+  grid-template-columns: 1fr;
+  gap: 16px;
   margin-top: 22px;
 }
 

@@ -78,7 +78,6 @@ export const metaAdsCases = [
     ],
     proof: [
       { src: '/meta-ads/grizzly-rubber-tracks/proof-1.jpg', label: 'Meta retargeting creative' },
-      { src: '/meta-ads/grizzly-rubber-tracks/proof-2.jpg', label: 'Campaign results' },
     ],
   },
   {
@@ -100,10 +99,11 @@ export const metaAdsCases = [
       { value: '450%', label: 'Return on ad spend' },
       { value: '60%', label: 'Budget in Meta ads' },
       { value: '$1M+', label: 'Ad spend managed' },
+      { value: '45%', label: 'Year-on-year growth' },
     ],
     proof: [
       { src: '/meta-ads/pratt/proof-1.jpg', label: 'Meta ad creatives' },
-      { src: '/meta-ads/pratt/proof-2.jpg', label: 'Campaign results' },
+      { src: '/meta-ads/pratt/proof-2.jpg', label: 'Bottom-of-funnel creatives' },
     ],
   },
   {

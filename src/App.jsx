@@ -23,8 +23,8 @@ export default function App() {
         <Marquee />
         <Services />
         <Portfolio />
-        <MetaAds />
         <Reel />
+        <MetaAds />
         <About />
         <Process />
         <Stats />
