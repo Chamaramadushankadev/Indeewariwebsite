@@ -27,8 +27,8 @@ export const metaAdsCases = [
       { value: 'Meta-first', label: 'Paid social focus' },
     ],
     proof: [
-      { src: '/meta-ads/zoku/dashboard.svg', label: 'Meta Ads Manager dashboard' },
-      { src: '/meta-ads/zoku/creative.svg', label: 'Ad creative' },
+      { src: '/meta-ads/zoku/proof-1.jpg', label: 'Social ad creative' },
+      { src: '/meta-ads/zoku/proof-2.jpg', label: 'Retargeting creative' },
     ],
   },
   {
@@ -52,8 +52,8 @@ export const metaAdsCases = [
       { value: 'Full-funnel', label: 'Meta + retention' },
     ],
     proof: [
-      { src: '/meta-ads/believe-baby/dashboard.svg', label: 'Meta Ads Manager dashboard' },
-      { src: '/meta-ads/believe-baby/creative.svg', label: 'Ad creative' },
+      { src: '/meta-ads/believe-baby/proof-1.jpg', label: 'Social ad creative' },
+      { src: '/meta-ads/believe-baby/proof-2.jpg', label: 'Social ads refresh' },
     ],
   },
   {
@@ -77,8 +77,8 @@ export const metaAdsCases = [
       { value: '1,000+', label: 'SKUs managed' },
     ],
     proof: [
-      { src: '/meta-ads/grizzly-rubber-tracks/dashboard.svg', label: 'Meta Ads Manager dashboard' },
-      { src: '/meta-ads/grizzly-rubber-tracks/creative.svg', label: 'Ad creative' },
+      { src: '/meta-ads/grizzly-rubber-tracks/proof-1.jpg', label: 'Meta retargeting creative' },
+      { src: '/meta-ads/grizzly-rubber-tracks/proof-2.jpg', label: 'Campaign results' },
     ],
   },
   {
@@ -102,8 +102,8 @@ export const metaAdsCases = [
       { value: '$1M+', label: 'Ad spend managed' },
     ],
     proof: [
-      { src: '/meta-ads/pratt/dashboard.svg', label: 'Meta Ads Manager dashboard' },
-      { src: '/meta-ads/pratt/creative.svg', label: 'Ad creative' },
+      { src: '/meta-ads/pratt/proof-1.jpg', label: 'Meta ad creatives' },
+      { src: '/meta-ads/pratt/proof-2.jpg', label: 'Campaign results' },
     ],
   },
   {
@@ -127,8 +127,8 @@ export const metaAdsCases = [
       { value: '$180k', label: 'Ad spend managed' },
     ],
     proof: [
-      { src: '/meta-ads/heritage-gifts/dashboard.svg', label: 'Meta Ads Manager dashboard' },
-      { src: '/meta-ads/heritage-gifts/creative.svg', label: 'Ad creative' },
+      { src: '/meta-ads/heritage-gifts/proof-1.jpg', label: 'Meta Ads Manager results' },
+      { src: '/meta-ads/heritage-gifts/proof-2.jpg', label: 'Ad creative' },
     ],
   },
   {
@@ -152,8 +152,8 @@ export const metaAdsCases = [
       { value: '$42K', label: 'Ad spend managed' },
     ],
     proof: [
-      { src: '/meta-ads/fashion-apparel/dashboard.svg', label: 'Meta Ads Manager dashboard' },
-      { src: '/meta-ads/fashion-apparel/creative.svg', label: 'Ad creative' },
+      { src: '/meta-ads/fashion-apparel/proof-1.jpg', label: 'Meta Ads Manager results' },
+      { src: '/meta-ads/fashion-apparel/proof-2.jpg', label: 'Ad creative' },
     ],
   },
   {
@@ -177,8 +177,8 @@ export const metaAdsCases = [
       { value: '$124K', label: 'Ad spend managed' },
     ],
     proof: [
-      { src: '/meta-ads/spine-wellness/dashboard.svg', label: 'Meta Ads Manager dashboard' },
-      { src: '/meta-ads/spine-wellness/creative.svg', label: 'Lead form creative' },
+      { src: '/meta-ads/spine-wellness/proof-1.jpg', label: 'Meta Ads Manager results' },
+      { src: '/meta-ads/spine-wellness/proof-2.jpg', label: 'Lead form creative' },
     ],
   },
   {
@@ -202,8 +202,8 @@ export const metaAdsCases = [
       { value: '$50K', label: 'Ad spend managed' },
     ],
     proof: [
-      { src: '/meta-ads/medical-aesthetics/dashboard.svg', label: 'Meta Ads Manager dashboard' },
-      { src: '/meta-ads/medical-aesthetics/creative.svg', label: 'Lead form creative' },
+      { src: '/meta-ads/medical-aesthetics/proof-1.jpg', label: 'Meta Ads Manager results' },
+      { src: '/meta-ads/medical-aesthetics/proof-2.jpg', label: 'Lead form creative' },
     ],
   },
 ]

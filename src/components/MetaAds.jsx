@@ -76,7 +76,8 @@ function MetaCaseModal({ item, onClose }) {
         </div>
 
         <p className="meta-modal__note">
-          Placeholder visuals — swap the files in <code>public/meta-ads/{item.id}/</code>{' '}
+          Placeholder visuals — swap <code>proof-1.jpg</code> and{' '}
+          <code>proof-2.jpg</code> in <code>public/meta-ads/{item.id}/</code>{' '}
           with your real Meta Ads screenshots.
         </p>
       </div>
