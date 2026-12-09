@@ -35,7 +35,7 @@ export const platforms = [
 ]
 
 export const stats = [
-  { value: '5+', label: 'Years in social & video' },
+  { value: '$25M', label: 'Revenue generated' },
   { value: '15k+', label: 'Ad & video assets delivered' },
   { value: '60+', label: 'Brands & creators' },
   { value: '25M+', label: 'Paid & organic reach' },
