@@ -24,7 +24,7 @@ export default function Nav() {
     <header className={`nav ${scrolled ? 'nav--scrolled' : ''}`}>
       <div className="nav__inner container">
         <a href="#top" className="logo" aria-label="Chamara Madushanka — home">
-          <span className="logo__mark">CM</span>
+          <img className="logo__mark" src="/logo.png" alt="" />
           <span className="logo__text">
             Chamara<span className="logo__dot">.</span>
           </span>

@@ -3,6 +3,19 @@ import { metaAdsCases } from '../data/metaAds.js'
 import { Icon } from './Icons.jsx'
 import { Reveal } from './Reveal.jsx'
 
+const dashboardFirst = [
+  'fashion-apparel',
+  'heritage-gifts',
+  'spine-wellness',
+  'medical-aesthetics',
+]
+
+const orderedCases = [...metaAdsCases].sort((a, b) => {
+  const ai = dashboardFirst.indexOf(a.id)
+  const bi = dashboardFirst.indexOf(b.id)
+  return (ai === -1 ? dashboardFirst.length : ai) - (bi === -1 ? dashboardFirst.length : bi)
+})
+
 function MetaCaseModal({ item, onClose }) {
   useEffect(() => {
     const onKey = (e) => {
@@ -75,12 +88,6 @@ function MetaCaseModal({ item, onClose }) {
             </ul>
           </section>
         </div>
-
-        <p className="meta-modal__note">
-          Placeholder visuals — swap <code>proof-1.jpg</code> and{' '}
-          <code>proof-2.jpg</code> in <code>public/meta-ads/{item.id}/</code>{' '}
-          with your real Meta Ads screenshots.
-        </p>
       </div>
     </div>
   )
@@ -111,7 +118,7 @@ export default function MetaAds() {
         </div>
 
         <div className="meta__grid">
-          {metaAdsCases.map((item, i) => (
+          {orderedCases.map((item, i) => (
             <Reveal key={item.id} delay={i * 60} className="meta-card">
               <button
                 type="button"
@@ -120,7 +127,6 @@ export default function MetaAds() {
                 aria-label={`Open ${item.client} case study`}
               >
                 <img src={item.proof[0].src} alt="" loading="lazy" />
-                <span className="meta-card__badge">Meta Ads</span>
               </button>
               <div className="meta-card__body">
                 <div className="meta-card__head">
