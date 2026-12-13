@@ -17,6 +17,7 @@ export const profile = {
 export const navLinks = [
   { label: 'Work', href: '#work' },
   { label: 'Services', href: '#services' },
+  { label: 'Meta Ads', href: '#meta-ads' },
   { label: 'About', href: '#about' },
   { label: 'Showreel', href: '#reel' },
 ]
