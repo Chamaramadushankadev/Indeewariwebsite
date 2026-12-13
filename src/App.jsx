@@ -3,6 +3,7 @@ import Hero from './components/Hero.jsx'
 import Marquee from './components/Marquee.jsx'
 import Services from './components/Services.jsx'
 import Portfolio from './components/Portfolio.jsx'
+import MetaAds from './components/MetaAds.jsx'
 import Reel from './components/Reel.jsx'
 import SocialFeed from './components/SocialFeed.jsx'
 import About from './components/About.jsx'
@@ -23,6 +24,7 @@ export default function App() {
         <Services />
         <Portfolio />
         <Reel />
+        <MetaAds />
         <About />
         <Process />
         <Stats />
