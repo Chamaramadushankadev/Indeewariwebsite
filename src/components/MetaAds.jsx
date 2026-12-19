@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import { metaAdsCases } from '../data/metaAds.js'
 import { Icon } from './Icons.jsx'
 import { Reveal } from './Reveal.jsx'
@@ -16,7 +16,49 @@ const orderedCases = [...metaAdsCases].sort((a, b) => {
   return (ai === -1 ? dashboardFirst.length : ai) - (bi === -1 ? dashboardFirst.length : bi)
 })
 
+const ROUTE_RE = /^\/meta-ads\/([^/]+)\/?$/
+
+function metaCasePath(item) {
+  return `/meta-ads/${encodeURIComponent(item.id)}`
+}
+
+function metaCaseUrl(item) {
+  return new URL(metaCasePath(item), window.location.origin).href
+}
+
+function caseFromPath(pathname) {
+  const m = pathname.match(ROUTE_RE)
+  if (!m) return null
+  let id = m[1]
+  try {
+    id = decodeURIComponent(id)
+  } catch (e) {}
+  return metaAdsCases.find((item) => item.id === id) || null
+}
+
+function copyLink(text) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    return navigator.clipboard.writeText(text).catch(() => fallbackCopy(text))
+  }
+  return Promise.resolve(fallbackCopy(text))
+}
+
+function fallbackCopy(text) {
+  const ta = document.createElement('textarea')
+  ta.value = text
+  ta.style.position = 'fixed'
+  ta.style.opacity = '0'
+  document.body.appendChild(ta)
+  ta.select()
+  try {
+    document.execCommand('copy')
+  } catch (e) {}
+  ta.remove()
+}
+
 function MetaCaseModal({ item, onClose }) {
+  const [copied, setCopied] = useState(false)
+
   useEffect(() => {
     const onKey = (e) => {
       if (e.key === 'Escape') onClose()
@@ -29,6 +71,13 @@ function MetaCaseModal({ item, onClose }) {
       document.body.style.overflow = prev
     }
   }, [onClose])
+
+  const onCopy = () => {
+    copyLink(metaCaseUrl(item)).then(() => {
+      setCopied(true)
+      setTimeout(() => setCopied(false), 1500)
+    })
+  }
 
   return (
     <div className="modal meta-modal" role="dialog" aria-modal="true" aria-label={`${item.client} Meta ads case study`}>
@@ -44,6 +93,10 @@ function MetaCaseModal({ item, onClose }) {
           <p className="meta-modal__industry">
             {item.industry} · {item.markets}
           </p>
+          <button type="button" className="meta-modal__copy" onClick={onCopy}>
+            <Icon name={copied ? 'check' : 'link'} size={15} />
+            {copied ? 'Link copied' : 'Copy link'}
+          </button>
         </div>
 
         <h4 className="meta-modal__metrics-title">Results</h4>
@@ -94,7 +147,43 @@ function MetaCaseModal({ item, onClose }) {
 }
 
 export default function MetaAds() {
-  const [active, setActive] = useState(null)
+  const [active, setActive] = useState(() => caseFromPath(window.location.pathname))
+  const [copiedId, setCopiedId] = useState(null)
+
+  const closeCase = useCallback(() => {
+    if (window.history.state && window.history.state.metaCase) {
+      window.history.back()
+      return
+    }
+    if (caseFromPath(window.location.pathname)) {
+      window.history.replaceState(null, '', '/#meta-ads')
+      const section = document.getElementById('meta-ads')
+      if (section) section.scrollIntoView()
+    }
+    setActive(null)
+  }, [])
+
+  useEffect(() => {
+    const sync = () => {
+      setActive(caseFromPath(window.location.pathname))
+    }
+    window.addEventListener('popstate', sync)
+    return () => window.removeEventListener('popstate', sync)
+  }, [])
+
+  const openCase = (item) => {
+    setActive(item)
+    if (window.location.pathname !== metaCasePath(item)) {
+      window.history.pushState({ metaCase: item.id }, '', metaCasePath(item))
+    }
+  }
+
+  const copyCardLink = (item) => {
+    copyLink(metaCaseUrl(item)).then(() => {
+      setCopiedId(item.id)
+      setTimeout(() => setCopiedId((cur) => (cur === item.id ? null : cur)), 1500)
+    })
+  }
 
   return (
     <section className="section meta" id="meta-ads">
@@ -123,7 +212,7 @@ export default function MetaAds() {
               <button
                 type="button"
                 className="meta-card__media"
-                onClick={() => setActive(item)}
+                onClick={() => openCase(item)}
                 aria-label={`Open ${item.client} case study`}
               >
                 <img src={item.proof[0].src} alt="" loading="lazy" />
@@ -142,21 +231,33 @@ export default function MetaAds() {
                     </div>
                   ))}
                 </div>
-                <button
-                  type="button"
-                  className="meta-card__link"
-                  onClick={() => setActive(item)}
-                >
-                  View case study
-                  <Icon name="arrow" size={16} />
-                </button>
+                <div className="meta-card__actions">
+                  <button
+                    type="button"
+                    className="meta-card__link"
+                    onClick={() => openCase(item)}
+                  >
+                    View case study
+                    <Icon name="arrow" size={16} />
+                  </button>
+                  <button
+                    type="button"
+                    className="meta-card__copy"
+                    onClick={() => copyCardLink(item)}
+                    title={`Copy ${item.client} link`}
+                    aria-label={`Copy ${item.client} link`}
+                  >
+                    <Icon name={copiedId === item.id ? 'check' : 'link'} size={15} />
+                    {copiedId === item.id ? 'Copied' : 'Copy link'}
+                  </button>
+                </div>
               </div>
             </Reveal>
           ))}
         </div>
       </div>
 
-      {active && <MetaCaseModal item={active} onClose={() => setActive(null)} />}
+      {active && <MetaCaseModal item={active} onClose={closeCase} />}
     </section>
   )
 }
