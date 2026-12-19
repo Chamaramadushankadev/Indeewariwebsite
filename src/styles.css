@@ -2988,6 +2988,48 @@ a.contact__detail:hover {
   gap: 11px;
 }
 
+.meta-card__actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.meta-card__actions .meta-card__link {
+  margin-top: 0;
+}
+
+.meta-card__copy,
+.meta-modal__copy {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    color 0.3s,
+    border-color 0.3s,
+    background 0.3s;
+}
+
+.meta-card__copy:hover,
+.meta-modal__copy:hover {
+  color: var(--cream);
+  border-color: var(--gold);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.meta-modal__copy {
+  margin-top: 14px;
+}
+
 /* Modal */
 
 .meta-modal__panel {
